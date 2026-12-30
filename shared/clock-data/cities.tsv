@@ -1,0 +1,479 @@
+# key	city	region	iana	windows	compact	search	compatIana
+china	北京	中国	Asia/Shanghai	China Standard Time	北京	CN 中国 Beijing PEK BJS 京 北京时间 beijing bj	Asia/Shanghai
+finland	赫尔辛基	芬兰	Europe/Helsinki	FLE Standard Time	赫尔辛基	Helsinki Helsinki, Finland HEL EET EEST 芬兰时间 fihel FI 芬兰 heerxinji hexj	Europe/Helsinki
+western	洛杉矶	美西	America/Los_Angeles	Pacific Standard Time	洛杉矶	Los Angeles Pacific Pacific-New PST8PDT Los Angeles, United States 美西 美国西部 LA LAX PST PDT 太平洋时间 California 加州 uslax US 美国 luoshanji lsj	America/Los_Angeles
+usnyc	纽约	美国	America/New_York	Eastern Standard Time	纽约	New York Eastern EST5EDT New York, United States 美国东部 美东 NYC JFK EST EDT 纽约市 usnyc US 美国 niuyue ny	America/New_York
+gblon	伦敦	英国	Europe/London	GMT Standard Time	伦敦	London Belfast GB GB-Eire London, United Kingdom 英伦 LHR GMT BST UK gblon GB 英国 lundun ld	Europe/London
+jptyo	东京	日本	Asia/Tokyo	Tokyo Standard Time	东京	Tokyo Japan Tokyo, Japan TYO NRT HND JST jptyo JP 日本 dongjing dj	Asia/Tokyo
+sgsin	新加坡	新加坡	Asia/Singapore	Singapore Standard Time	新加坡	Singapore Singapore Singapore SG SIN 新加坡时间 sgsin SG 新加坡 xinjiapo xjp	Asia/Singapore
+cnsha	上海	中国	Asia/Shanghai	China Standard Time	上海	Shanghai Chongqing Chungking Harbin PRC Shanghai, China 上海 PVG SHA 中国大陆 CST cnsha CN 中国 shanghai sh	Asia/Shanghai
+hkhkg	香港	中国	Asia/Hong_Kong	China Standard Time	香港	Hong Kong Hongkong Hong Kong SAR China 香港 HK HKG hkhkg HK 中国香港特别行政区 xianggang xg	Asia/Hong_Kong
+frpar	巴黎	法国	Europe/Paris	Romance Standard Time	巴黎	Paris Paris, France frpar FR 法国 bali bl	Europe/Paris
+ausyd	悉尼	澳大利亚	Australia/Sydney	AUS Eastern Standard Time	悉尼	Sydney ACT Canberra NSW Sydney, Australia 雪梨 SYD ausyd AU 澳大利亚 xini xn	Australia/Sydney
+aedxb	迪拜	阿拉伯联合酋长国	Asia/Dubai	Arabian Standard Time	迪拜	Dubai Dubai, United Arab Emirates aedxb AE 阿拉伯联合酋长国 dibai db	Asia/Dubai
+krsel	首尔	韩国	Asia/Seoul	Korea Standard Time	首尔	Seoul ROK Seoul, South Korea 首尔 汉城 ICN krsel KR 韩国 shouer se	Asia/Seoul
+twtpe	台北	中国台湾	Asia/Taipei	Taipei Standard Time	台北	Taipei ROC Taipei, Taiwan 台北 Taipei TPE twtpe TW 台湾 taibei tb	Asia/Taipei
+cator	多伦多	加拿大	America/Toronto	Eastern Standard Time	多伦多	Toronto Montreal Eastern Nipigon Thunder Bay Toronto, Canada cator CA 加拿大 duolunduo dld	America/Toronto
+ussfo	旧金山	美国	America/Los_Angeles	Pacific Standard Time	旧金山	US 美国 San Francisco SFO SF 三藩市 硅谷 jiujinshan jjs	America/Los_Angeles
+deber	柏林	德国	Europe/Berlin	W. Europe Standard Time	柏林	Berlin Berlin, Germany deber DE 德国 bolin bl	Europe/Berlin
+cnshenzhen	深圳	中国	Asia/Shanghai	China Standard Time	深圳	CN 中国 Shenzhen SZX shenzhen sz	Asia/Shanghai
+indelhi	新德里	印度	Asia/Kolkata	India Standard Time	新德里	IN 印度 Delhi New Delhi DEL xindeli xdl	Asia/Calcutta
+npktm	加德满都	尼泊尔	Asia/Kathmandu	Nepal Standard Time	加德满都	Katmandu Kathmandu Kathmandu, Nepal 尼泊尔 KTM npktm NP 尼泊尔 jiademandu jdmd	Asia/Katmandu
+nzakl	奥克兰	新西兰	Pacific/Auckland	New Zealand Standard Time	奥克兰	Auckland NZ Auckland, New Zealand nzakl NZ 新西兰 aokelan akl	Pacific/Auckland
+utc	UTC	协调世界时	Etc/UTC	UTC	UTC	格林尼治 GMT Universal Zulu	UTC
+ciabj	阿比让	科特迪瓦	Africa/Abidjan	Greenwich Standard Time	阿比让	Abidjan Abidjan, Côte d'Ivoire ciabj CI 科特迪瓦 abirang abr	Africa/Abidjan
+ghacc	阿克拉	加纳	Africa/Accra	Greenwich Standard Time	阿克拉	Accra Accra, Ghana ghacc GH 加纳 akela akl	Africa/Accra
+etadd	亚的斯亚贝巴	埃塞俄比亚	Africa/Addis_Ababa	E. Africa Standard Time	亚的斯亚…	Addis Ababa Addis Ababa, Ethiopia etadd ET 埃塞俄比亚 yadesiyabeiba ydsybb	Africa/Addis_Ababa
+dzalg	阿尔及尔	阿尔及利亚	Africa/Algiers	W. Central Africa Standard Time	阿尔及尔	Algiers Algiers, Algeria dzalg DZ 阿尔及利亚 aerjier aeje	Africa/Algiers
+erasm	阿斯马拉	厄立特里亚	Africa/Asmara	E. Africa Standard Time	阿斯马拉	Asmera Asmara Asmara, Eritrea erasm ER 厄立特里亚 asimala asml	Africa/Asmera
+mlbko	巴马科	马里	Africa/Bamako	Greenwich Standard Time	巴马科	Bamako Timbuktu Bamako, Mali mlbko ML 马里 bamake bmk	Africa/Bamako
+cfbgf	班吉	中非共和国	Africa/Bangui	W. Central Africa Standard Time	班吉	Bangui Bangui, Central African Republic cfbgf CF 中非共和国 banji bj	Africa/Bangui
+gmbjl	班珠尔	冈比亚	Africa/Banjul	Greenwich Standard Time	班珠尔	Banjul Banjul, Gambia gmbjl GM 冈比亚 banzhuer bze	Africa/Banjul
+gwoxb	比绍	几内亚比绍	Africa/Bissau	Greenwich Standard Time	比绍	Bissau Bissau, Guinea-Bissau gwoxb GW 几内亚比绍 bishao bs	Africa/Bissau
+mwblz	布兰太尔	马拉维	Africa/Blantyre	South Africa Standard Time	布兰太尔	Blantyre Blantyre, Malawi mwblz MW 马拉维 bulantaier blte	Africa/Blantyre
+cgbzv	布拉柴维尔	刚果（布）	Africa/Brazzaville	W. Central Africa Standard Time	布拉柴维尔	Brazzaville Brazzaville, Republic of the Congo cgbzv CG 刚果（布） bulachaiweier blcwe	Africa/Brazzaville
+bibjm	布琼布拉	布隆迪	Africa/Bujumbura	South Africa Standard Time	布琼布拉	Bujumbura Bujumbura, Burundi bibjm BI 布隆迪 buqiongbula bqbl	Africa/Bujumbura
+egcai	开罗	埃及	Africa/Cairo	Egypt Standard Time	开罗	Cairo Egypt Cairo, Egypt egcai EG 埃及 kailuo kl	Africa/Cairo
+macas	卡萨布兰卡	摩洛哥	Africa/Casablanca	Morocco Standard Time	卡萨布兰卡	Casablanca Casablanca, Morocco macas MA 摩洛哥 kasabulanka ksblk	Africa/Casablanca
+esceu	休达	西班牙	Africa/Ceuta	Romance Standard Time	休达	Ceuta Ceuta, Spain esceu ES 西班牙 xiuda xd	Africa/Ceuta
+gncky	科纳克里	几内亚	Africa/Conakry	Greenwich Standard Time	科纳克里	Conakry Conakry, Guinea gncky GN 几内亚 kenakeli knkl	Africa/Conakry
+sndkr	达喀尔	塞内加尔	Africa/Dakar	Greenwich Standard Time	达喀尔	Dakar Dakar, Senegal sndkr SN 塞内加尔 dakaer dke	Africa/Dakar
+tzdar	达累斯萨拉姆	坦桑尼亚	Africa/Dar_es_Salaam	E. Africa Standard Time	达累斯萨…	Dar es Salaam Dar es Salaam, Tanzania tzdar TZ 坦桑尼亚 daleisisalamu dlsslm	Africa/Dar_es_Salaam
+djjib	吉布提	吉布提	Africa/Djibouti	E. Africa Standard Time	吉布提	Djibouti Djibouti djjib DJ 吉布提 jibuti jbt	Africa/Djibouti
+cmdla	杜阿拉	喀麦隆	Africa/Douala	W. Central Africa Standard Time	杜阿拉	Douala Douala, Cameroon cmdla CM 喀麦隆 duala dal	Africa/Douala
+eheai	阿尤恩	西撒哈拉	Africa/El_Aaiun	Morocco Standard Time	阿尤恩	El Aaiun El Aaiún, Western Sahara eheai EH 西撒哈拉 ayouen aye	Africa/El_Aaiun
+slfna	弗里敦	塞拉利昂	Africa/Freetown	Greenwich Standard Time	弗里敦	Freetown Freetown, Sierra Leone slfna SL 塞拉利昂 fulidun fld	Africa/Freetown
+bwgbe	哈博罗内	博茨瓦纳	Africa/Gaborone	South Africa Standard Time	哈博罗内	Gaborone Gaborone, Botswana bwgbe BW 博茨瓦纳 haboluonei hbln	Africa/Gaborone
+zwhre	哈拉雷	津巴布韦	Africa/Harare	South Africa Standard Time	哈拉雷	Harare Harare, Zimbabwe zwhre ZW 津巴布韦 halalei hll	Africa/Harare
+zajnb	约翰内斯堡	南非	Africa/Johannesburg	South Africa Standard Time	约堡	Johannesburg Johannesburg, South Africa zajnb ZA 南非 yuehanneisibao yhnsb	Africa/Johannesburg
+zajnbcape	开普敦	南非	Africa/Johannesburg	South Africa Standard Time	开普敦	ZA 南非 Cape Town CPT kaipudun kpd	Africa/Johannesburg
+ssjub	朱巴	南苏丹	Africa/Juba	South Sudan Standard Time	朱巴	Juba Juba, South Sudan ssjub SS 南苏丹 zhuba zb	Africa/Juba
+ugkla	坎帕拉	乌干达	Africa/Kampala	E. Africa Standard Time	坎帕拉	Kampala Kampala, Uganda ugkla UG 乌干达 kanpala kpl	Africa/Kampala
+sdkrt	喀土穆	苏丹	Africa/Khartoum	Sudan Standard Time	喀土穆	Khartoum Khartoum, Sudan sdkrt SD 苏丹 katumu ktm	Africa/Khartoum
+rwkgl	基加利	卢旺达	Africa/Kigali	South Africa Standard Time	基加利	Kigali Kigali, Rwanda rwkgl RW 卢旺达 jijiali jjl	Africa/Kigali
+cdfih	金沙萨	刚果（金）	Africa/Kinshasa	W. Central Africa Standard Time	金沙萨	Kinshasa Kinshasa, Democratic Republic of the Congo cdfih CD 刚果（金） jinshasa jss	Africa/Kinshasa
+nglos	拉各斯	尼日利亚	Africa/Lagos	W. Central Africa Standard Time	拉各斯	Lagos Lagos, Nigeria nglos NG 尼日利亚 lagesi lgs	Africa/Lagos
+galbv	利伯维尔	加蓬	Africa/Libreville	W. Central Africa Standard Time	利伯维尔	Libreville Libreville, Gabon galbv GA 加蓬 liboweier lbwe	Africa/Libreville
+tglfw	洛美	多哥	Africa/Lome	Greenwich Standard Time	洛美	Lome Lomé, Togo tglfw TG 多哥 luomei lm	Africa/Lome
+aolad	罗安达	安哥拉	Africa/Luanda	W. Central Africa Standard Time	罗安达	Luanda Luanda, Angola aolad AO 安哥拉 luoanda lad	Africa/Luanda
+cdfbm	卢本巴希	刚果（金）	Africa/Lubumbashi	South Africa Standard Time	卢本巴希	Lubumbashi Lubumbashi, Democratic Republic of the Congo cdfbm CD 刚果（金） lubenbaxi lbbx	Africa/Lubumbashi
+zmlun	卢萨卡	赞比亚	Africa/Lusaka	South Africa Standard Time	卢萨卡	Lusaka Lusaka, Zambia zmlun ZM 赞比亚 lusaka lsk	Africa/Lusaka
+gqssg	马拉博	赤道几内亚	Africa/Malabo	W. Central Africa Standard Time	马拉博	Malabo Malabo, Equatorial Guinea gqssg GQ 赤道几内亚 malabo mlb	Africa/Malabo
+mzmpm	马普托	莫桑比克	Africa/Maputo	South Africa Standard Time	马普托	Maputo Maputo, Mozambique mzmpm MZ 莫桑比克 maputuo mpt	Africa/Maputo
+lsmsu	马塞卢	莱索托	Africa/Maseru	South Africa Standard Time	马塞卢	Maseru Maseru, Lesotho lsmsu LS 莱索托 masailu msl	Africa/Maseru
+szqmn	姆巴巴纳	斯威士兰	Africa/Mbabane	South Africa Standard Time	姆巴巴纳	Mbabane Mbabane, Swaziland szqmn SZ 斯威士兰 mubabana mbbn	Africa/Mbabane
+somgq	摩加迪沙	索马里	Africa/Mogadishu	E. Africa Standard Time	摩加迪沙	Mogadishu Mogadishu, Somalia somgq SO 索马里 mojiadisha mjds	Africa/Mogadishu
+lrmlw	蒙罗维亚	利比里亚	Africa/Monrovia	Greenwich Standard Time	蒙罗维亚	Monrovia Monrovia, Liberia lrmlw LR 利比里亚 mengluoweiya mlwy	Africa/Monrovia
+kenbo	内罗毕	肯尼亚	Africa/Nairobi	E. Africa Standard Time	内罗毕	Nairobi Nairobi, Kenya kenbo KE 肯尼亚 neiluobi nlb	Africa/Nairobi
+tdndj	恩贾梅纳	乍得	Africa/Ndjamena	W. Central Africa Standard Time	恩贾梅纳	Ndjamena N'Djamena, Chad tdndj TD 乍得 enjiameina ejmn	Africa/Ndjamena
+nenim	尼亚美	尼日尔	Africa/Niamey	W. Central Africa Standard Time	尼亚美	Niamey Niamey, Niger nenim NE 尼日尔 niyamei nym	Africa/Niamey
+mrnkc	努瓦克肖特	毛里塔尼亚	Africa/Nouakchott	Greenwich Standard Time	努瓦克肖特	Nouakchott Nouakchott, Mauritania mrnkc MR 毛里塔尼亚 nuwakexiaote nwkxt	Africa/Nouakchott
+bfoua	瓦加杜古	布基纳法索	Africa/Ouagadougou	Greenwich Standard Time	瓦加杜古	Ouagadougou Ouagadougou, Burkina Faso bfoua BF 布基纳法索 wajiadugu wjdg	Africa/Ouagadougou
+bjptn	波多诺伏	贝宁	Africa/Porto-Novo	W. Central Africa Standard Time	波多诺伏	Porto-Novo Porto-Novo, Benin bjptn BJ 贝宁 boduonuofu bdnf	Africa/Porto-Novo
+sttms	圣多美	圣多美和普林西比	Africa/Sao_Tome	Sao Tome Standard Time	圣多美	Sao Tome São Tomé, São Tomé and Príncipe sttms ST 圣多美和普林西比 shengduomei sdm	Africa/Sao_Tome
+lytip	的黎波里	利比亚	Africa/Tripoli	Libya Standard Time	的黎波里	Tripoli Libya Tripoli, Libya lytip LY 利比亚 deliboli dlbl	Africa/Tripoli
+tntun	突尼斯	突尼斯	Africa/Tunis	W. Central Africa Standard Time	突尼斯	Tunis Tunis, Tunisia tntun TN 突尼斯 tunisi tns	Africa/Tunis
+nawdh	温得和克	纳米比亚	Africa/Windhoek	Namibia Standard Time	温得和克	Windhoek Windhoek, Namibia nawdh NA 纳米比亚 wendeheke wdhk	Africa/Windhoek
+usadk	埃达克	美国	America/Adak	Aleutian Standard Time	埃达克	Adak Atka Aleutian Adak (Alaska), United States usadk US 美国 aidake adk	America/Adak
+usanc	安克雷奇	美国	America/Anchorage	Alaskan Standard Time	安克雷奇	Anchorage Alaska Anchorage, United States usanc US 美国 ankeleiqi aklq	America/Anchorage
+aiaxa	安圭拉	安圭拉	America/Anguilla	SA Western Standard Time	安圭拉	Anguilla Anguilla aiaxa AI 安圭拉 anguila agl	America/Anguilla
+aganu	安提瓜	安提瓜和巴布达	America/Antigua	SA Western Standard Time	安提瓜	Antigua Antigua aganu AG 安提瓜和巴布达 antigua atg	America/Antigua
+braux	阿拉瓜伊纳	巴西	America/Araguaina	Tocantins Standard Time	阿拉瓜伊纳	Araguaina Araguaína, Brazil braux BR 巴西 alaguayina algyn	America/Araguaina
+arbue	布宜诺斯艾利斯	阿根廷	America/Argentina/Buenos_Aires	Argentina Standard Time	布宜诺斯	Buenos Aires Buenos Aires Buenos Aires, Argentina arbue AR 阿根廷 buyinuosiailisi bynsals	America/Buenos_Aires
+arctc	卡塔马卡	阿根廷	America/Argentina/Catamarca	Argentina Standard Time	卡塔马卡	Catamarca Catamarca ComodRivadavia Catamarca, Argentina arctc AR 阿根廷 katamaka ktmk	America/Catamarca
+arcor	科尔多瓦	阿根廷	America/Argentina/Cordoba	Argentina Standard Time	科尔多瓦	Cordoba Cordoba Rosario Córdoba, Argentina arcor AR 阿根廷 keerduowa kedw	America/Cordoba
+arjuj	胡胡伊	阿根廷	America/Argentina/Jujuy	Argentina Standard Time	胡胡伊	Jujuy Jujuy Jujuy, Argentina arjuj AR 阿根廷 huhuyi hhy	America/Jujuy
+arirj	拉里奥哈	阿根廷	America/Argentina/La_Rioja	Argentina Standard Time	拉里奥哈	La Rioja La Rioja, Argentina arirj AR 阿根廷 laliaoha llah	America/Argentina/La_Rioja
+armdz	门多萨	阿根廷	America/Argentina/Mendoza	Argentina Standard Time	门多萨	Mendoza Mendoza Mendoza, Argentina armdz AR 阿根廷 menduosa mds	America/Mendoza
+arrgl	里奥加耶戈斯	阿根廷	America/Argentina/Rio_Gallegos	Argentina Standard Time	里奥加耶…	Rio Gallegos Río Gallegos, Argentina arrgl AR 阿根廷 liaojiayegesi lajygs	America/Argentina/Rio_Gallegos
+arsla	萨尔塔	阿根廷	America/Argentina/Salta	Argentina Standard Time	萨尔塔	Salta Salta, Argentina arsla AR 阿根廷 saerta set	America/Argentina/Salta
+aruaq	圣胡安	阿根廷	America/Argentina/San_Juan	Argentina Standard Time	圣胡安	San Juan San Juan, Argentina aruaq AR 阿根廷 shenghuan sha	America/Argentina/San_Juan
+arluq	圣路易斯	阿根廷	America/Argentina/San_Luis	Argentina Standard Time	圣路易斯	San Luis San Luis, Argentina arluq AR 阿根廷 shengluyisi slys	America/Argentina/San_Luis
+artuc	图库曼	阿根廷	America/Argentina/Tucuman	Argentina Standard Time	图库曼	Tucuman Tucumán, Argentina artuc AR 阿根廷 tukuman tkm	America/Argentina/Tucuman
+arush	乌斯怀亚	阿根廷	America/Argentina/Ushuaia	Argentina Standard Time	乌斯怀亚	Ushuaia Ushuaia, Argentina arush AR 阿根廷 wusihuaiya wshy	America/Argentina/Ushuaia
+awaua	阿鲁巴	阿鲁巴	America/Aruba	SA Western Standard Time	阿鲁巴	Aruba Aruba awaua AW 阿鲁巴 aluba alb	America/Aruba
+pyasu	亚松森	巴拉圭	America/Asuncion	Paraguay Standard Time	亚松森	Asuncion Asunción, Paraguay pyasu PY 巴拉圭 yasongsen yss	America/Asuncion
+cayzs	阿蒂科肯	加拿大	America/Atikokan	SA Pacific Standard Time	阿蒂科肯	Coral Harbour Atikokan Atikokan, Canada cayzs CA 加拿大 adikeken adkk	America/Coral_Harbour
+brssa	巴伊亚	巴西	America/Bahia	Bahia Standard Time	巴伊亚	Bahia Bahia, Brazil brssa BR 巴西 bayiya byy	America/Bahia
+mxpvr	巴伊亚班德拉斯	墨西哥	America/Bahia_Banderas	Central Standard Time (Mexico)	巴伊亚班…	Bahia Banderas Bahía de Banderas, Mexico mxpvr MX 墨西哥 bayiyabandelasi byybdls	America/Bahia_Banderas
+bbbgi	巴巴多斯	巴巴多斯	America/Barbados	SA Western Standard Time	巴巴多斯	Barbados Barbados bbbgi BB 巴巴多斯 babaduosi bbds	America/Barbados
+brbel	贝伦	巴西	America/Belem	SA Eastern Standard Time	贝伦	Belem Belém, Brazil brbel BR 巴西 beilun bl	America/Belem
+bzbze	伯利兹	伯利兹	America/Belize	Central America Standard Time	伯利兹	Belize Belize bzbze BZ 伯利兹 bolizi blz	America/Belize
+caybx	布兰克萨布隆	加拿大	America/Blanc-Sablon	SA Western Standard Time	布兰克萨…	Blanc-Sablon Blanc-Sablon, Canada caybx CA 加拿大 bulankesabulong blksbl	America/Blanc-Sablon
+brbvb	博阿维斯塔	巴西	America/Boa_Vista	SA Western Standard Time	博阿维斯塔	Boa Vista Boa Vista, Brazil brbvb BR 巴西 boaweisita bawst	America/Boa_Vista
+cobog	波哥大	哥伦比亚	America/Bogota	SA Pacific Standard Time	波哥大	Bogota Bogotá, Colombia cobog CO 哥伦比亚 bogeda bgd	America/Bogota
+usboi	博伊西	美国	America/Boise	Mountain Standard Time	博伊西	Boise Boise (Idaho), United States usboi US 美国 boyixi byx	America/Boise
+caycb	剑桥湾	加拿大	America/Cambridge_Bay	Mountain Standard Time	剑桥湾	Cambridge Bay Cambridge Bay, Canada caycb CA 加拿大 jianqiaowan jqw	America/Cambridge_Bay
+brcgr	大坎普	巴西	America/Campo_Grande	Central Brazilian Standard Time	大坎普	Campo Grande Campo Grande, Brazil brcgr BR 巴西 dakanpu dkp	America/Campo_Grande
+mxcun	坎昆	墨西哥	America/Cancun	Eastern Standard Time (Mexico)	坎昆	Cancun Cancún, Mexico mxcun MX 墨西哥 kankun kk	America/Cancun
+veccs	加拉加斯	委内瑞拉	America/Caracas	Venezuela Standard Time	加拉加斯	Caracas Caracas, Venezuela veccs VE 委内瑞拉 jialajiasi jljs	America/Caracas
+gfcay	卡宴	法属圭亚那	America/Cayenne	SA Eastern Standard Time	卡宴	Cayenne Cayenne, French Guiana gfcay GF 法属圭亚那 kayan ky	America/Cayenne
+kygec	开曼	开曼群岛	America/Cayman	SA Pacific Standard Time	开曼	Cayman Cayman Islands kygec KY 开曼群岛 kaiman km	America/Cayman
+usaustin	奥斯汀	美国	America/Chicago	Central Standard Time	奥斯汀	US 美国 Austin AUS aositing ast	America/Chicago
+uschi	芝加哥	美国	America/Chicago	Central Standard Time	芝加哥	Chicago Central CST6CDT Chicago, United States 美中 芝加哥 ORD uschi US 美国 zhijiage zjg	America/Chicago
+usdallas	达拉斯	美国	America/Chicago	Central Standard Time	达拉斯	US 美国 Dallas DFW dalasi dls	America/Chicago
+ushouston	休斯敦	美国	America/Chicago	Central Standard Time	休斯敦	US 美国 Houston IAH 休斯顿 xiusidun xsd	America/Chicago
+mxchi	奇瓦瓦	墨西哥	America/Chihuahua	Central Standard Time (Mexico)	奇瓦瓦	Chihuahua Chihuahua, Mexico mxchi MX 墨西哥 qiwawa qww	America/Chihuahua
+mxcjs	华雷斯城	墨西哥	America/Ciudad_Juarez	Mountain Standard Time	华雷斯城	Ciudad Juarez Ciudad Juárez, Mexico mxcjs MX 墨西哥 hualeisicheng hlsc	America/Ciudad_Juarez
+crsjo	哥斯达黎加	哥斯达黎加	America/Costa_Rica	Central America Standard Time	哥斯达黎加	Costa Rica Costa Rica crsjo CR 哥斯达黎加 gesidalijia gsdlj	America/Costa_Rica
+clcxq	科伊艾克	智利	America/Coyhaique	Magallanes Standard Time	科伊艾克	Coyhaique Aysén Region, Chile clcxq CL 智利 keyiaike kyak	America/Coyhaique
+cacfq	克雷斯顿	加拿大	America/Creston	US Mountain Standard Time	克雷斯顿	Creston Creston, Canada cacfq CA 加拿大 keleisidun klsd	America/Creston
+brcgb	库亚巴	巴西	America/Cuiaba	Central Brazilian Standard Time	库亚巴	Cuiaba Cuiabá, Brazil brcgb BR 巴西 kuyaba kyb	America/Cuiaba
+ancur	库拉索	库拉索	America/Curacao	SA Western Standard Time	库拉索	Curacao Curaçao ancur CW 库拉索 kulasuo kls	America/Curacao
+gldkshvn	丹马沙文	格陵兰	America/Danmarkshavn	Greenwich Standard Time	丹马沙文	Danmarkshavn Danmarkshavn, Greenland gldkshvn GL 格陵兰 danmashawen dmsw	America/Danmarkshavn
+cayda	道森	加拿大	America/Dawson	Yukon Standard Time	道森	Dawson Dawson, Canada cayda CA 加拿大 daosen ds	America/Dawson
+caydq	道森克里克	加拿大	America/Dawson_Creek	US Mountain Standard Time	道森克里克	Dawson Creek Dawson Creek, Canada caydq CA 加拿大 daosenkelike dsklk	America/Dawson_Creek
+usden	丹佛	美国	America/Denver	Mountain Standard Time	丹佛	Denver Shiprock Navajo Mountain MST7MDT Denver, United States usden US 美国 danfu df	America/Denver
+usdet	底特律	美国	America/Detroit	Eastern Standard Time	底特律	Detroit Michigan Detroit, United States usdet US 美国 ditelv dtl	America/Detroit
+dmdom	多米尼加	多米尼克	America/Dominica	SA Western Standard Time	多米尼加	Dominica Dominica dmdom DM 多米尼克 duominijia dmnj	America/Dominica
+cacalgary	卡尔加里	加拿大	America/Edmonton	Mountain Standard Time	卡尔加里	CA 加拿大 Calgary YYC kaerjiali kejl	America/Edmonton
+caedm	埃德蒙顿	加拿大	America/Edmonton	Mountain Standard Time	埃德蒙顿	Edmonton Mountain Yellowknife Edmonton, Canada caedm CA 加拿大 aidemengdun admd	America/Edmonton
+brern	依伦尼贝	巴西	America/Eirunepe	SA Pacific Standard Time	依伦尼贝	Eirunepe Eirunepé, Brazil brern BR 巴西 yilunnibei ylnb	America/Eirunepe
+svsal	萨尔瓦多	萨尔瓦多	America/El_Salvador	Central America Standard Time	萨尔瓦多	El Salvador El Salvador svsal SV 萨尔瓦多 saerwaduo sewd	America/El_Salvador
+cafne	纳尔逊堡	加拿大	America/Fort_Nelson	US Mountain Standard Time	纳尔逊堡	Fort Nelson Fort Nelson, Canada cafne CA 加拿大 naerxunbao nexb	America/Fort_Nelson
+brfor	福塔雷萨	巴西	America/Fortaleza	SA Eastern Standard Time	福塔雷萨	Fortaleza Fortaleza, Brazil brfor BR 巴西 futaleisa ftls	America/Fortaleza
+caglb	格莱斯贝	加拿大	America/Glace_Bay	Atlantic Standard Time	格莱斯贝	Glace Bay Glace Bay, Canada caglb CA 加拿大 gelaisibei glsb	America/Glace_Bay
+cagoo	古斯湾	加拿大	America/Goose_Bay	Atlantic Standard Time	古斯湾	Goose Bay Goose Bay, Canada cagoo CA 加拿大 gusiwan gsw	America/Goose_Bay
+tcgdt	大特克	特克斯和凯科斯群岛	America/Grand_Turk	Turks And Caicos Standard Time	大特克	Grand Turk Grand Turk, Turks and Caicos Islands tcgdt TC 特克斯和凯科斯群岛 dateke dtk	America/Grand_Turk
+gdgnd	格林纳达	格林纳达	America/Grenada	SA Western Standard Time	格林纳达	Grenada Grenada gdgnd GD 格林纳达 gelinnada glnd	America/Grenada
+gpbbr	瓜德罗普	瓜德罗普	America/Guadeloupe	SA Western Standard Time	瓜德罗普	Guadeloupe Guadeloupe gpbbr GP 瓜德罗普 guadeluopu gdlp	America/Guadeloupe
+gtgua	危地马拉	危地马拉	America/Guatemala	Central America Standard Time	危地马拉	Guatemala Guatemala gtgua GT 危地马拉 weidimala wdml	America/Guatemala
+ecgye	瓜亚基尔	厄瓜多尔	America/Guayaquil	SA Pacific Standard Time	瓜亚基尔	Guayaquil Guayaquil, Ecuador ecgye EC 厄瓜多尔 guayajier gyje	America/Guayaquil
+gygeo	圭亚那	圭亚那	America/Guyana	SA Western Standard Time	圭亚那	Guyana Guyana gygeo GY 圭亚那 guiyana gyn	America/Guyana
+cahal	哈利法克斯	加拿大	America/Halifax	Atlantic Standard Time	哈利法克斯	Halifax Atlantic Halifax, Canada cahal CA 加拿大 halifakesi hlfks	America/Halifax
+cuhav	哈瓦那	古巴	America/Havana	Cuba Standard Time	哈瓦那	Havana Cuba Havana, Cuba cuhav CU 古巴 hawana hwn	America/Havana
+mxhmo	埃莫西约	墨西哥	America/Hermosillo	US Mountain Standard Time	埃莫西约	Hermosillo Hermosillo, Mexico mxhmo MX 墨西哥 aimoxiyue amxy	America/Hermosillo
+usind	印第安纳波利斯	美国	America/Indiana/Indianapolis	US Eastern Standard Time	印第安纳	Indianapolis Fort Wayne Indianapolis East-Indiana Indianapolis, United States usind US 美国 yindiannabolisi ydanbls	America/Indianapolis
+usknx	印第安纳州诺克斯	美国	America/Indiana/Knox	Central Standard Time	诺克斯	Knox Knox IN Indiana-Starke Knox (Indiana), United States usknx US 美国 yindiannazhounuokesi ydanznks	America/Indiana/Knox
+usaeg	印第安纳州马伦戈	美国	America/Indiana/Marengo	US Eastern Standard Time	马伦戈	Marengo Marengo (Indiana), United States usaeg US 美国 yindiannazhoumalunge ydanzmlg	America/Indiana/Marengo
+uswsq	印第安纳州彼得斯堡	美国	America/Indiana/Petersburg	Eastern Standard Time	彼得斯堡	Petersburg Petersburg (Indiana), United States uswsq US 美国 yindiannazhoubidesibao ydanzbdsb	America/Indiana/Petersburg
+ustel	印第安纳州特尔城	美国	America/Indiana/Tell_City	Central Standard Time	特尔城	Tell City Tell City (Indiana), United States ustel US 美国 yindiannazhouteercheng ydanztec	America/Indiana/Tell_City
+usinvev	印第安纳州维维市	美国	America/Indiana/Vevay	US Eastern Standard Time	维维市	Vevay Vevay (Indiana), United States usinvev US 美国 yindiannazhouweiweishi ydanzwws	America/Indiana/Vevay
+usoea	印第安纳州温森斯	美国	America/Indiana/Vincennes	Eastern Standard Time	温森斯	Vincennes Vincennes (Indiana), United States usoea US 美国 yindiannazhouwensensi ydanzwss	America/Indiana/Vincennes
+uswlz	印第安纳州威纳马克	美国	America/Indiana/Winamac	Eastern Standard Time	威纳马克	Winamac Winamac (Indiana), United States uswlz US 美国 yindiannazhouweinamake ydanzwnmk	America/Indiana/Winamac
+cayev	伊努维克	加拿大	America/Inuvik	Mountain Standard Time	伊努维克	Inuvik Inuvik, Canada cayev CA 加拿大 yinuweike ynwk	America/Inuvik
+caiql	伊魁特	加拿大	America/Iqaluit	Eastern Standard Time	伊魁特	Iqaluit Pangnirtung Iqaluit, Canada caiql CA 加拿大 yikuite ykt	America/Iqaluit
+jmkin	牙买加	牙买加	America/Jamaica	SA Pacific Standard Time	牙买加	Jamaica Jamaica Jamaica jmkin JM 牙买加 yamaijia ymj	America/Jamaica
+usjnu	朱诺	美国	America/Juneau	Alaskan Standard Time	朱诺	Juneau Juneau (Alaska), United States usjnu US 美国 zhunuo zn	America/Juneau
+uslui	路易斯维尔	美国	America/Kentucky/Louisville	Eastern Standard Time	路易斯维尔	Louisville Louisville Louisville (Kentucky), United States uslui US 美国 luyisiweier lyswe	America/Louisville
+usmoc	肯塔基州蒙蒂塞洛	美国	America/Kentucky/Monticello	Eastern Standard Time	蒙蒂塞洛	Monticello Monticello (Kentucky), United States usmoc US 美国 kentajizhoumengdisailuo ktjzmdsl	America/Kentucky/Monticello
+bqkra	克拉伦代克	荷属加勒比区	America/Kralendijk	SA Western Standard Time	克拉伦代克	Kralendijk Bonaire, Sint Estatius and Saba bqkra BQ 荷属加勒比区 kelalundaike klldk	America/Kralendijk
+bolpb	拉巴斯	玻利维亚	America/La_Paz	SA Western Standard Time	拉巴斯	La Paz La Paz, Bolivia bolpb BO 玻利维亚 labasi lbs	America/La_Paz
+pelim	利马	秘鲁	America/Lima	SA Pacific Standard Time	利马	Lima Lima, Peru pelim PE 秘鲁 lima lm	America/Lima
+uslasvegas	拉斯维加斯	美国	America/Los_Angeles	Pacific Standard Time	拉斯维加斯	US 美国 Las Vegas LAS lasiweijiasi lswjs	America/Los_Angeles
+ussandiego	圣迭戈	美国	America/Los_Angeles	Pacific Standard Time	圣迭戈	US 美国 San Diego SAN 圣地亚哥 shengdiege sdg	America/Los_Angeles
+ussanjose	圣何塞	美国	America/Los_Angeles	Pacific Standard Time	圣何塞	US 美国 San Jose SJC shenghesai shs	America/Los_Angeles
+usseattle	西雅图	美国	America/Los_Angeles	Pacific Standard Time	西雅图	US 美国 Seattle SEA xiyatu xyt	America/Los_Angeles
+sxphi	下太子区	荷属圣马丁	America/Lower_Princes	SA Western Standard Time	下太子区	Lower Princes Sint Maarten sxphi SX 荷属圣马丁 xiataiziqu xtzq	America/Lower_Princes
+brmcz	马塞约	巴西	America/Maceio	SA Eastern Standard Time	马塞约	Maceio Maceió, Brazil brmcz BR 巴西 masaiyue msy	America/Maceio
+nimga	马那瓜	尼加拉瓜	America/Managua	Central America Standard Time	马那瓜	Managua Managua, Nicaragua nimga NI 尼加拉瓜 managua mng	America/Managua
+brmao	马瑙斯	巴西	America/Manaus	SA Western Standard Time	马瑙斯	Manaus West Manaus, Brazil brmao BR 巴西 manaosi mns	America/Manaus
+gpmsb	马里戈特	法属圣马丁	America/Marigot	SA Western Standard Time	马里戈特	Marigot Marigot, Saint Martin gpmsb MF 法属圣马丁 maligete mlgt	America/Marigot
+mqfdf	马提尼克	马提尼克	America/Martinique	SA Western Standard Time	马提尼克	Martinique Martinique mqfdf MQ 马提尼克 matinike mtnk	America/Martinique
+mxmam	马塔莫罗斯	墨西哥	America/Matamoros	Central Standard Time	马塔莫罗斯	Matamoros Matamoros, Mexico mxmam MX 墨西哥 matamoluosi mtmls	America/Matamoros
+mxmzt	马萨特兰	墨西哥	America/Mazatlan	Mountain Standard Time (Mexico)	马萨特兰	Mazatlan BajaSur Mazatlán, Mexico mxmzt MX 墨西哥 masatelan mstl	America/Mazatlan
+usmnm	梅诺米尼	美国	America/Menominee	Central Standard Time	梅诺米尼	Menominee Menominee (Michigan), United States usmnm US 美国 meinuomini mnmn	America/Menominee
+mxmid	梅里达	墨西哥	America/Merida	Central Standard Time (Mexico)	梅里达	Merida Mérida, Mexico mxmid MX 墨西哥 meilida mld	America/Merida
+usmtm	梅特拉卡特拉	美国	America/Metlakatla	Alaskan Standard Time	梅特拉卡…	Metlakatla Metlakatla (Alaska), United States usmtm US 美国 meitelakatela mtlktl	America/Metlakatla
+mxmex	墨西哥城	墨西哥	America/Mexico_City	Central Standard Time (Mexico)	墨西哥城	Mexico City General Mexico City, Mexico mxmex MX 墨西哥 moxigecheng mxgc	America/Mexico_City
+pmmqc	密克隆	圣皮埃尔和密克隆群岛	America/Miquelon	Saint Pierre Standard Time	密克隆	Miquelon Saint Pierre and Miquelon pmmqc PM 圣皮埃尔和密克隆群岛 mikelong mkl	America/Miquelon
+camon	蒙克顿	加拿大	America/Moncton	Atlantic Standard Time	蒙克顿	Moncton Moncton, Canada camon CA 加拿大 mengkedun mkd	America/Moncton
+mxmty	蒙特雷	墨西哥	America/Monterrey	Central Standard Time (Mexico)	蒙特雷	Monterrey Monterrey, Mexico mxmty MX 墨西哥 mengtelei mtl	America/Monterrey
+uymvd	蒙得维的亚	乌拉圭	America/Montevideo	Montevideo Standard Time	蒙得维的亚	Montevideo Montevideo, Uruguay uymvd UY 乌拉圭 mengdeweideya mdwdy	America/Montevideo
+msmni	蒙特塞拉特	蒙特塞拉特	America/Montserrat	SA Western Standard Time	蒙特塞拉特	Montserrat Montserrat msmni MS 蒙特塞拉特 mengtesailate mtslt	America/Montserrat
+bsnas	拿骚	巴哈马	America/Nassau	Eastern Standard Time	拿骚	Nassau Nassau, Bahamas bsnas BS 巴哈马 nasao ns	America/Nassau
+usatlanta	亚特兰大	美国	America/New_York	Eastern Standard Time	亚特兰大	US 美国 Atlanta ATL yatelanda ytld	America/New_York
+usboston	波士顿	美国	America/New_York	Eastern Standard Time	波士顿	US 美国 Boston BOS boshidun bsd	America/New_York
+usdc	华盛顿	美国	America/New_York	Eastern Standard Time	华盛顿	US 美国 Washington DC IAD huashengdun hsd	America/New_York
+usmiami	迈阿密	美国	America/New_York	Eastern Standard Time	迈阿密	US 美国 Miami MIA maiami mam	America/New_York
+usphilly	费城	美国	America/New_York	Eastern Standard Time	费城	US 美国 Philadelphia PHL feicheng fc	America/New_York
+usome	诺姆	美国	America/Nome	Alaskan Standard Time	诺姆	Nome Nome (Alaska), United States usome US 美国 nuomu nm	America/Nome
+brfen	洛罗尼亚	巴西	America/Noronha	UTC-02	洛罗尼亚	Noronha DeNoronha Fernando de Noronha, Brazil brfen BR 巴西 luoluoniya llny	America/Noronha
+usxul	北达科他州比尤拉	美国	America/North_Dakota/Beulah	Central Standard Time	比尤拉	Beulah Beulah (North Dakota), United States usxul US 美国 beidaketazhoubiyoula bdktzbyl	America/North_Dakota/Beulah
+usndcnt	北达科他州申特	美国	America/North_Dakota/Center	Central Standard Time	申特	Center Center (North Dakota), United States usndcnt US 美国 beidaketazhoushente bdktzst	America/North_Dakota/Center
+usndnsl	北达科他州新塞勒姆	美国	America/North_Dakota/New_Salem	Central Standard Time	新塞勒姆	New Salem New Salem (North Dakota), United States usndnsl US 美国 beidaketazhouxinsaileimu bdktzxslm	America/North_Dakota/New_Salem
+glgoh	努克	格陵兰	America/Nuuk	Greenland Standard Time	努克	Godthab Nuuk Nuuk (Godthåb), Greenland glgoh GL 格陵兰 nuke nk	America/Godthab
+mxoji	奥希纳加	墨西哥	America/Ojinaga	Central Standard Time	奥希纳加	Ojinaga Ojinaga, Mexico mxoji MX 墨西哥 aoxinajia axnj	America/Ojinaga
+papty	巴拿马	巴拿马	America/Panama	SA Pacific Standard Time	巴拿马	Panama EST Panama papty PA 巴拿马 banama bnm	America/Panama
+srpbm	帕拉马里博	苏里南	America/Paramaribo	SA Eastern Standard Time	帕拉马里博	Paramaribo Paramaribo, Suriname srpbm SR 苏里南 palamalibo plmlb	America/Paramaribo
+usphx	凤凰城	美国	America/Phoenix	US Mountain Standard Time	凤凰城	Phoenix Arizona MST Phoenix, United States 凤凰城 PHX usphx US 美国 fenghuangcheng fhc	America/Phoenix
+htpap	太子港	海地	America/Port-au-Prince	Haiti Standard Time	太子港	Port-au-Prince Port-au-Prince, Haiti htpap HT 海地 taizigang tzg	America/Port-au-Prince
+ttpos	西班牙港	特立尼达和多巴哥	America/Port_of_Spain	SA Western Standard Time	西班牙港	Port of Spain Port of Spain, Trinidad and Tobago ttpos TT 特立尼达和多巴哥 xibanyagang xbyg	America/Port_of_Spain
+brpvh	波多韦柳	巴西	America/Porto_Velho	SA Western Standard Time	波多韦柳	Porto Velho Porto Velho, Brazil brpvh BR 巴西 boduoweiliu bdwl	America/Porto_Velho
+prsju	波多黎各	波多黎各	America/Puerto_Rico	SA Western Standard Time	波多黎各	Puerto Rico Puerto Rico prsju PR 波多黎各 boduolige bdlg	America/Puerto_Rico
+clpuq	蓬塔阿雷纳斯	智利	America/Punta_Arenas	Magallanes Standard Time	蓬塔阿雷…	Punta Arenas Punta Arenas, Chile clpuq CL 智利 pengtaaleinasi ptalns	America/Punta_Arenas
+cayek	兰今湾	加拿大	America/Rankin_Inlet	Central Standard Time	兰今湾	Rankin Inlet Rankin Inlet, Canada cayek CA 加拿大 lanjinwan ljw	America/Rankin_Inlet
+brrec	累西腓	巴西	America/Recife	SA Eastern Standard Time	累西腓	Recife Recife, Brazil brrec BR 巴西 leixifei lxf	America/Recife
+careg	里贾纳	加拿大	America/Regina	Canada Central Standard Time	里贾纳	Regina East-Saskatchewan Saskatchewan Regina, Canada careg CA 加拿大 lijiana ljn	America/Regina
+careb	雷索卢特	加拿大	America/Resolute	Central Standard Time	雷索卢特	Resolute Resolute, Canada careb CA 加拿大 leisuolute lslt	America/Resolute
+brrbr	里奥布郎库	巴西	America/Rio_Branco	SA Pacific Standard Time	里奥布郎库	Rio Branco Porto Acre Acre Rio Branco, Brazil brrbr BR 巴西 liaobulangku lablk	America/Rio_Branco
+brstm	圣塔伦	巴西	America/Santarem	SA Eastern Standard Time	圣塔伦	Santarem Santarém, Brazil brstm BR 巴西 shengtalun stl	America/Santarem
+clscl	圣地亚哥	智利	America/Santiago	Pacific SA Standard Time	圣地亚哥	Santiago Continental Santiago, Chile clscl CL 智利 shengdiyage sdyg	America/Santiago
+dosdq	圣多明各	多米尼加共和国	America/Santo_Domingo	SA Western Standard Time	圣多明各	Santo Domingo Santo Domingo, Dominican Republic dosdq DO 多米尼加共和国 shengduomingge sdmg	America/Santo_Domingo
+brriodej	里约热内卢	巴西	America/Sao_Paulo	E. South America Standard Time	里约	BR 巴西 Rio de Janeiro GIG liyuereneilu lyrnl	America/Sao_Paulo
+brsao	圣保罗	巴西	America/Sao_Paulo	E. South America Standard Time	圣保罗	Sao Paulo East São Paulo, Brazil brsao BR 巴西 shengbaoluo sbl	America/Sao_Paulo
+globy	斯科列斯比桑德	格陵兰	America/Scoresbysund	Azores Standard Time	斯科列斯…	Scoresbysund Ittoqqortoormiit (Scoresbysund), Greenland globy GL 格陵兰 sikeliesibisangde sklsbsd	America/Scoresbysund
+ussit	锡特卡	美国	America/Sitka	Alaskan Standard Time	锡特卡	Sitka Sitka (Alaska), United States ussit US 美国 xiteka xtk	America/Sitka
+gpsbh	圣巴泰勒米岛	圣巴泰勒米	America/St_Barthelemy	SA Western Standard Time	圣巴泰勒…	St Barthelemy Saint Barthélemy gpsbh BL 圣巴泰勒米 shengbataileimidao sbtlmd	America/St_Barthelemy
+casjf	圣约翰斯	加拿大	America/St_Johns	Newfoundland Standard Time	圣约翰斯	St Johns Newfoundland St. John's, Canada casjf CA 加拿大 shengyuehansi syhs	America/St_Johns
+knbas	圣基茨	圣基茨和尼维斯	America/St_Kitts	SA Western Standard Time	圣基茨	St Kitts Saint Kitts knbas KN 圣基茨和尼维斯 shengjici sjc	America/St_Kitts
+lccas	圣卢西亚	圣卢西亚	America/St_Lucia	SA Western Standard Time	圣卢西亚	St Lucia Saint Lucia lccas LC 圣卢西亚 shengluxiya slxy	America/St_Lucia
+vistt	圣托马斯	美属维尔京群岛	America/St_Thomas	SA Western Standard Time	圣托马斯	St Thomas Virgin Saint Thomas, U.S. Virgin Islands vistt VI 美属维尔京群岛 shengtuomasi stms	America/St_Thomas
+vcsvd	圣文森特	圣文森特和格林纳丁斯	America/St_Vincent	SA Western Standard Time	圣文森特	St Vincent Saint Vincent, Saint Vincent and the Grenadines vcsvd VC 圣文森特和格林纳丁斯 shengwensente swst	America/St_Vincent
+cayyn	斯威夫特卡伦特	加拿大	America/Swift_Current	Canada Central Standard Time	斯威夫特…	Swift Current Swift Current, Canada cayyn CA 加拿大 siweifutekalunte swftklt	America/Swift_Current
+hntgu	特古西加尔巴	洪都拉斯	America/Tegucigalpa	Central America Standard Time	特古西加…	Tegucigalpa Tegucigalpa, Honduras hntgu HN 洪都拉斯 teguxijiaerba tgxjeb	America/Tegucigalpa
+glthu	图勒	格陵兰	America/Thule	Atlantic Standard Time	图勒	Thule Qaanaaq (Thule), Greenland glthu GL 格陵兰 tulei tl	America/Thule
+mxtij	蒂华纳	墨西哥	America/Tijuana	Pacific Standard Time (Mexico)	蒂华纳	Tijuana Ensenada BajaNorte Santa Isabel Tijuana, Mexico mxtij MX 墨西哥 dihuana dhn	America/Tijuana
+camontreal	蒙特利尔	加拿大	America/Toronto	Eastern Standard Time	蒙特利尔	CA 加拿大 Montreal YUL mengtelier mtle	America/Toronto
+caottawa	渥太华	加拿大	America/Toronto	Eastern Standard Time	渥太华	CA 加拿大 Ottawa YOW wotaihua wth	America/Toronto
+vgtov	托尔托拉	英属维尔京群岛	America/Tortola	SA Western Standard Time	托尔托拉	Tortola Tortola, British Virgin Islands vgtov VG 英属维尔京群岛 tuoertuola tetl	America/Tortola
+cavan	温哥华	加拿大	America/Vancouver	British Columbia Standard Time	温哥华	Vancouver Pacific Vancouver, Canada cavan CA 加拿大 wengehua wgh	America/Vancouver
+cayxy	怀特霍斯	加拿大	America/Whitehorse	Yukon Standard Time	怀特霍斯	Whitehorse Yukon Whitehorse, Canada cayxy CA 加拿大 huaitehuosi hths	America/Whitehorse
+cawnp	温尼伯	加拿大	America/Winnipeg	Central Standard Time	温尼伯	Winnipeg Central Rainy River Winnipeg, Canada cawnp CA 加拿大 wennibo wnb	America/Winnipeg
+usyak	亚库塔特	美国	America/Yakutat	Alaskan Standard Time	亚库塔特	Yakutat Yakutat (Alaska), United States usyak US 美国 yakutate yktt	America/Yakutat
+aqcas	卡塞	南极洲	Antarctica/Casey	Central Pacific Standard Time	卡塞	Casey Casey Station, Bailey Peninsula aqcas AQ 南极洲 kasai ks	Antarctica/Casey
+aqdav	戴维斯	南极洲	Antarctica/Davis	SE Asia Standard Time	戴维斯	Davis Davis Station, Vestfold Hills aqdav AQ 南极洲 daiweisi dws	Antarctica/Davis
+aqddu	迪蒙·迪维尔	南极洲	Antarctica/DumontDUrville	West Pacific Standard Time	迪蒙·迪…	DumontDUrville Dumont d'Urville Station, Terre Adélie aqddu AQ 南极洲 dimeng·diweier dm·dwe	Antarctica/DumontDUrville
+aumqi	麦夸里岛	澳大利亚	Antarctica/Macquarie	Tasmania Standard Time	麦夸里岛	Macquarie Macquarie Island Station, Macquarie Island aumqi AU 澳大利亚 maikualidao mkld	Antarctica/Macquarie
+aqmaw	莫森	南极洲	Antarctica/Mawson	West Asia Standard Time	莫森	Mawson Mawson Station, Holme Bay aqmaw AQ 南极洲 mosen ms	Antarctica/Mawson
+aqmcm	麦克默多	南极洲	Antarctica/McMurdo	New Zealand Standard Time	麦克默多	McMurdo South Pole McMurdo Station, Ross Island aqmcm AQ 南极洲 maikemoduo mkmd	Antarctica/McMurdo
+aqplm	帕尔默	南极洲	Antarctica/Palmer	SA Eastern Standard Time	帕尔默	Palmer Palmer Station, Anvers Island aqplm AQ 南极洲 paermo pem	Antarctica/Palmer
+aqrot	罗瑟拉	南极洲	Antarctica/Rothera	SA Eastern Standard Time	罗瑟拉	Rothera Rothera Station, Adelaide Island aqrot AQ 南极洲 luosela lsl	Antarctica/Rothera
+aqsyw	昭和	南极洲	Antarctica/Syowa	E. Africa Standard Time	昭和	Syowa Syowa Station, East Ongul Island aqsyw AQ 南极洲 zhaohe zh	Antarctica/Syowa
+aqvos	沃斯托克	南极洲	Antarctica/Vostok	Central Asia Standard Time	沃斯托克	Vostok Vostok Station, Lake Vostok aqvos AQ 南极洲 wosituoke wstk	Antarctica/Vostok
+sjlyr	朗伊尔城	斯瓦尔巴和扬马延	Arctic/Longyearbyen	W. Europe Standard Time	朗伊尔城	Longyearbyen Jan Mayen Longyearbyen, Svalbard sjlyr SJ 斯瓦尔巴和扬马延 langyiercheng lyec	Arctic/Longyearbyen
+yeade	亚丁	也门	Asia/Aden	Arab Standard Time	亚丁	Aden Aden, Yemen yeade YE 也门 yading yd	Asia/Aden
+kzala	阿拉木图	哈萨克斯坦	Asia/Almaty	West Asia Standard Time	阿拉木图	Almaty Almaty, Kazakhstan kzala KZ 哈萨克斯坦 alamutu almt	Asia/Almaty
+joamm	安曼	约旦	Asia/Amman	Jordan Standard Time	安曼	Amman Amman, Jordan joamm JO 约旦 anman am	Asia/Amman
+rudyr	阿纳德尔	俄罗斯	Asia/Anadyr	Russia Time Zone 11	阿纳德尔	Anadyr Anadyr, Russia rudyr RU 俄罗斯 anadeer ande	Asia/Anadyr
+kzaau	阿克套	哈萨克斯坦	Asia/Aqtau	West Asia Standard Time	阿克套	Aqtau Aqtau, Kazakhstan kzaau KZ 哈萨克斯坦 aketao akt	Asia/Aqtau
+kzakx	阿克托别	哈萨克斯坦	Asia/Aqtobe	West Asia Standard Time	阿克托别	Aqtobe Aqtobe, Kazakhstan kzakx KZ 哈萨克斯坦 aketuobie aktb	Asia/Aqtobe
+tmasb	阿什哈巴德	土库曼斯坦	Asia/Ashgabat	West Asia Standard Time	阿什哈巴德	Ashgabat Ashkhabad Ashgabat, Turkmenistan tmasb TM 土库曼斯坦 ashenhabade ashbd	Asia/Ashgabat
+kzguw	阿特劳	哈萨克斯坦	Asia/Atyrau	West Asia Standard Time	阿特劳	Atyrau Atyrau (Guryev), Kazakhstan kzguw KZ 哈萨克斯坦 atelao atl	Asia/Atyrau
+iqbgw	巴格达	伊拉克	Asia/Baghdad	Arabic Standard Time	巴格达	Baghdad Baghdad, Iraq iqbgw IQ 伊拉克 bageda bgd	Asia/Baghdad
+bhbah	巴林	巴林	Asia/Bahrain	Arab Standard Time	巴林	Bahrain Bahrain bhbah BH 巴林 balin bl	Asia/Bahrain
+azbak	巴库	阿塞拜疆	Asia/Baku	Azerbaijan Standard Time	巴库	Baku Baku, Azerbaijan azbak AZ 阿塞拜疆 baku bk	Asia/Baku
+thbkk	曼谷	泰国	Asia/Bangkok	SE Asia Standard Time	曼谷	Bangkok Bangkok, Thailand thbkk TH 泰国 mangu mg	Asia/Bangkok
+rubax	巴尔瑙尔	俄罗斯	Asia/Barnaul	Altai Standard Time	巴尔瑙尔	Barnaul Barnaul, Russia rubax RU 俄罗斯 baernaoer bene	Asia/Barnaul
+lbbey	贝鲁特	黎巴嫩	Asia/Beirut	Middle East Standard Time	贝鲁特	Beirut Beirut, Lebanon lbbey LB 黎巴嫩 beilute blt	Asia/Beirut
+kgfru	比什凯克	吉尔吉斯斯坦	Asia/Bishkek	Central Asia Standard Time	比什凯克	Bishkek Bishkek, Kyrgyzstan kgfru KG 吉尔吉斯斯坦 bishenkaike bskk	Asia/Bishkek
+bnbwn	文莱	文莱	Asia/Brunei	Singapore Standard Time	文莱	Brunei Brunei bnbwn BN 文莱 wenlai wl	Asia/Brunei
+ruchita	赤塔	俄罗斯	Asia/Chita	Transbaikal Standard Time	赤塔	Chita Chita Zabaykalsky, Russia ruchita RU 俄罗斯 chita ct	Asia/Chita
+lkcmb	科伦坡	斯里兰卡	Asia/Colombo	Sri Lanka Standard Time	科伦坡	Colombo Colombo, Sri Lanka lkcmb LK 斯里兰卡 kelunpo klp	Asia/Colombo
+sydam	大马士革	叙利亚	Asia/Damascus	Syria Standard Time	大马士革	Damascus Damascus, Syria sydam SY 叙利亚 damashige dmsg	Asia/Damascus
+bddac	达卡	孟加拉国	Asia/Dhaka	Bangladesh Standard Time	达卡	Dhaka Dacca Dhaka, Bangladesh bddac BD 孟加拉国 daka dk	Asia/Dhaka
+tldil	帝力	东帝汶	Asia/Dili	Tokyo Standard Time	帝力	Dili Dili, East Timor tldil TL 东帝汶 dili dl	Asia/Dili
+aedhabi	阿布扎比	阿拉伯联合酋长国	Asia/Dubai	Arabian Standard Time	阿布扎比	AE 阿拉伯联合酋长国 Abu Dhabi AUH abuzhabi abzb	Asia/Dubai
+tjdyu	杜尚别	塔吉克斯坦	Asia/Dushanbe	West Asia Standard Time	杜尚别	Dushanbe Dushanbe, Tajikistan tjdyu TJ 塔吉克斯坦 dushangbie dsb	Asia/Dushanbe
+cyfmg	法马古斯塔	塞浦路斯	Asia/Famagusta	GTB Standard Time	法马古斯塔	Famagusta Famagusta, Cyprus cyfmg CY 塞浦路斯 famagusita fmgst	Asia/Famagusta
+gazastrp	加沙	巴勒斯坦领土	Asia/Gaza	West Bank Standard Time	加沙	Gaza Gaza Strip, Palestinian Territories gazastrp PS 巴勒斯坦领土 jiasha js	Asia/Gaza
+hebron	希伯伦	巴勒斯坦领土	Asia/Hebron	West Bank Standard Time	希伯伦	Hebron West Bank, Palestinian Territories hebron PS 巴勒斯坦领土 xibolun xbl	Asia/Hebron
+vnsgn	胡志明市	越南	Asia/Ho_Chi_Minh	SE Asia Standard Time	胡志明市	Saigon Ho Chi Minh Ho Chi Minh City, Vietnam vnsgn VN 越南 huzhimingshi hzms	Asia/Saigon
+mnhvd	科布多	蒙古	Asia/Hovd	W. Mongolia Standard Time	科布多	Hovd Khovd (Hovd), Mongolia mnhvd MN 蒙古 kebuduo kbd	Asia/Hovd
+ruikt	伊尔库茨克	俄罗斯	Asia/Irkutsk	North Asia East Standard Time	伊尔库茨克	Irkutsk Irkutsk, Russia ruikt RU 俄罗斯 yierkucike yekck	Asia/Irkutsk
+idjkt	雅加达	印度尼西亚	Asia/Jakarta	SE Asia Standard Time	雅加达	Jakarta Jakarta, Indonesia idjkt ID 印度尼西亚 yajiada yjd	Asia/Jakarta
+iddjj	查亚普拉	印度尼西亚	Asia/Jayapura	Tokyo Standard Time	查亚普拉	Jayapura Jayapura, Indonesia iddjj ID 印度尼西亚 chayapula cypl	Asia/Jayapura
+jeruslm	耶路撒冷	以色列	Asia/Jerusalem	Israel Standard Time	耶路撒冷	Jerusalem Tel Aviv Israel Jerusalem jeruslm IL 以色列 yelusaleng ylsl	Asia/Jerusalem
+afkbl	喀布尔	阿富汗	Asia/Kabul	Afghanistan Standard Time	喀布尔	Kabul Kabul, Afghanistan afkbl AF 阿富汗 kabuer kbe	Asia/Kabul
+rupkc	堪察加	俄罗斯	Asia/Kamchatka	Russia Time Zone 11	堪察加	Kamchatka Kamchatka Peninsula, Russia rupkc RU 俄罗斯 kanchajia kcj	Asia/Kamchatka
+pkkhi	卡拉奇	巴基斯坦	Asia/Karachi	Pakistan Standard Time	卡拉奇	Karachi Karachi, Pakistan pkkhi PK 巴基斯坦 kalaqi klq	Asia/Karachi
+rukhndg	汉德加	俄罗斯	Asia/Khandyga	Yakutsk Standard Time	汉德加	Khandyga Khandyga Tomponsky, Russia rukhndg RU 俄罗斯 handejia hdj	Asia/Khandyga
+inblr	班加罗尔	印度	Asia/Kolkata	India Standard Time	班加罗尔	IN 印度 Bengaluru Bangalore BLR banjialuoer bjle	Asia/Calcutta
+inccu	加尔各答	印度	Asia/Kolkata	India Standard Time	加尔各答	Calcutta Kolkata Kolkata, India inccu IN 印度 jiaergeda jegd	Asia/Calcutta
+inmumbai	孟买	印度	Asia/Kolkata	India Standard Time	孟买	IN 印度 Mumbai BOM mengmai mm	Asia/Calcutta
+rukra	克拉斯诺亚尔斯克	俄罗斯	Asia/Krasnoyarsk	North Asia Standard Time	克拉斯诺	Krasnoyarsk Krasnoyarsk, Russia rukra RU 俄罗斯 kelasinuoyaersike klsnyesk	Asia/Krasnoyarsk
+mykul	吉隆坡	马来西亚	Asia/Kuala_Lumpur	Singapore Standard Time	吉隆坡	Kuala Lumpur Kuala Lumpur, Malaysia mykul MY 马来西亚 jilongpo jlp	Asia/Kuala_Lumpur
+mykch	古晋	马来西亚	Asia/Kuching	Singapore Standard Time	古晋	Kuching Kuching, Malaysia mykch MY 马来西亚 gujin gj	Asia/Kuching
+kwkwi	科威特	科威特	Asia/Kuwait	Arab Standard Time	科威特	Kuwait Kuwait kwkwi KW 科威特 keweite kwt	Asia/Kuwait
+momfm	澳门	中国	Asia/Macau	China Standard Time	澳门	Macau Macao Macau SAR China momfm MO 中国澳门特别行政区 aomen am	Asia/Macau
+rugdx	马加丹	俄罗斯	Asia/Magadan	Magadan Standard Time	马加丹	Magadan Magadan, Russia rugdx RU 俄罗斯 majiadan mjd	Asia/Magadan
+idmak	望加锡	印度尼西亚	Asia/Makassar	Singapore Standard Time	望加锡	Makassar Ujung Pandang Makassar, Indonesia idmak ID 印度尼西亚 wangjiaxi wjx	Asia/Makassar
+phmnl	马尼拉	菲律宾	Asia/Manila	Singapore Standard Time	马尼拉	Manila Manila, Philippines phmnl PH 菲律宾 manila mnl	Asia/Manila
+ommct	马斯喀特	阿曼	Asia/Muscat	Arabian Standard Time	马斯喀特	Muscat Muscat, Oman ommct OM 阿曼 masikate mskt	Asia/Muscat
+cynic	尼科西亚	塞浦路斯	Asia/Nicosia	GTB Standard Time	尼科西亚	Nicosia Nicosia Nicosia, Cyprus cynic CY 塞浦路斯 nikexiya nkxy	Asia/Nicosia
+runoz	新库兹涅茨克	俄罗斯	Asia/Novokuznetsk	North Asia Standard Time	新库兹涅…	Novokuznetsk Novokuznetsk, Russia runoz RU 俄罗斯 xinkuziniecike xkznck	Asia/Novokuznetsk
+ruovb	新西伯利亚	俄罗斯	Asia/Novosibirsk	N. Central Asia Standard Time	新西伯利亚	Novosibirsk Novosibirsk, Russia ruovb RU 俄罗斯 xinxiboliya xxbly	Asia/Novosibirsk
+ruoms	鄂木斯克	俄罗斯	Asia/Omsk	Omsk Standard Time	鄂木斯克	Omsk Omsk, Russia ruoms RU 俄罗斯 emusike emsk	Asia/Omsk
+kzura	乌拉尔	哈萨克斯坦	Asia/Oral	West Asia Standard Time	乌拉尔	Oral Oral, Kazakhstan kzura KZ 哈萨克斯坦 wulaer wle	Asia/Oral
+khpnh	金边	柬埔寨	Asia/Phnom_Penh	SE Asia Standard Time	金边	Phnom Penh Phnom Penh, Cambodia khpnh KH 柬埔寨 jinbian jb	Asia/Phnom_Penh
+idpnk	坤甸	印度尼西亚	Asia/Pontianak	SE Asia Standard Time	坤甸	Pontianak Pontianak, Indonesia idpnk ID 印度尼西亚 kundian kd	Asia/Pontianak
+kpfnj	平壤	朝鲜	Asia/Pyongyang	North Korea Standard Time	平壤	Pyongyang Pyongyang, North Korea kpfnj KP 朝鲜 pingrang pr	Asia/Pyongyang
+qadoh	卡塔尔	卡塔尔	Asia/Qatar	Arab Standard Time	卡塔尔	Qatar Qatar qadoh QA 卡塔尔 kataer kte	Asia/Qatar
+kzksn	库斯塔奈	哈萨克斯坦	Asia/Qostanay	West Asia Standard Time	库斯塔奈	Qostanay Qostanay (Kostanay), Kazakhstan kzksn KZ 哈萨克斯坦 kusitanai kstn	Asia/Qostanay
+kzkzo	克孜洛尔达	哈萨克斯坦	Asia/Qyzylorda	Qyzylorda Standard Time	克孜洛尔达	Qyzylorda Kyzylorda, Kazakhstan kzkzo KZ 哈萨克斯坦 keziluoerda kzled	Asia/Qyzylorda
+saruh	利雅得	沙特阿拉伯	Asia/Riyadh	Arab Standard Time	利雅得	Riyadh Riyadh, Saudi Arabia saruh SA 沙特阿拉伯 liyade lyd	Asia/Riyadh
+ruuus	萨哈林	俄罗斯	Asia/Sakhalin	Sakhalin Standard Time	萨哈林	Sakhalin Sakhalin, Russia ruuus RU 俄罗斯 sahalin shl	Asia/Sakhalin
+uzskd	撒马尔罕	乌兹别克斯坦	Asia/Samarkand	West Asia Standard Time	撒马尔罕	Samarkand Samarkand, Uzbekistan uzskd UZ 乌兹别克斯坦 samaerhan smeh	Asia/Samarkand
+cnchangsha	长沙	中国	Asia/Shanghai	China Standard Time	长沙	CN 中国 Changsha CSX cs changsha cs	Asia/Shanghai
+cnchengdu	成都	中国	Asia/Shanghai	China Standard Time	成都	CN 中国 Chengdu CTU chengdu cd	Asia/Shanghai
+cnchongqing	重庆	中国	Asia/Shanghai	China Standard Time	重庆	CN 中国 Chongqing CKG cq chongqing cq	Asia/Shanghai
+cnfuzhou	福州	中国	Asia/Shanghai	China Standard Time	福州	CN 中国 Fuzhou FOC fuzhou fz	Asia/Shanghai
+cnguangzhou	广州	中国	Asia/Shanghai	China Standard Time	广州	CN 中国 Guangzhou CAN guangzhou gz	Asia/Shanghai
+cnhangzhou	杭州	中国	Asia/Shanghai	China Standard Time	杭州	CN 中国 Hangzhou HGH hangzhou hz	Asia/Shanghai
+cnharbin	哈尔滨	中国	Asia/Shanghai	China Standard Time	哈尔滨	CN 中国 Harbin HRB haerbin heb	Asia/Shanghai
+cnhefei	合肥	中国	Asia/Shanghai	China Standard Time	合肥	CN 中国 Hefei HFE hefei hf	Asia/Shanghai
+cnjinan	济南	中国	Asia/Shanghai	China Standard Time	济南	CN 中国 Jinan TNA jinan jn	Asia/Shanghai
+cnkunming	昆明	中国	Asia/Shanghai	China Standard Time	昆明	CN 中国 Kunming KMG kunming km	Asia/Shanghai
+cnnanjing	南京	中国	Asia/Shanghai	China Standard Time	南京	CN 中国 Nanjing NKG nanjing nj	Asia/Shanghai
+cnqingdao	青岛	中国	Asia/Shanghai	China Standard Time	青岛	CN 中国 Qingdao TAO qingdao qd	Asia/Shanghai
+cnshenyang	沈阳	中国	Asia/Shanghai	China Standard Time	沈阳	CN 中国 Shenyang SHE shenyang sy	Asia/Shanghai
+cnsuzhou	苏州	中国	Asia/Shanghai	China Standard Time	苏州	CN 中国 Suzhou suzhou sz	Asia/Shanghai
+cntaiyuan	太原	中国	Asia/Shanghai	China Standard Time	太原	CN 中国 Taiyuan TYN taiyuan ty	Asia/Shanghai
+cntianjin	天津	中国	Asia/Shanghai	China Standard Time	天津	CN 中国 Tianjin TSN tianjin tj	Asia/Shanghai
+cnwuhan	武汉	中国	Asia/Shanghai	China Standard Time	武汉	CN 中国 Wuhan WUH wuhan wh	Asia/Shanghai
+cnxiamen	厦门	中国	Asia/Shanghai	China Standard Time	厦门	CN 中国 Xiamen XMN xm xiamen xm	Asia/Shanghai
+cnxian	西安	中国	Asia/Shanghai	China Standard Time	西安	CN 中国 Xi'an Xian XIY xian xa	Asia/Shanghai
+cnzhengzhou	郑州	中国	Asia/Shanghai	China Standard Time	郑州	CN 中国 Zhengzhou CGO zhengzhou zz	Asia/Shanghai
+rusred	中科雷姆斯克	俄罗斯	Asia/Srednekolymsk	Russia Time Zone 10	中科雷姆…	Srednekolymsk Srednekolymsk, Russia rusred RU 俄罗斯 zhongkeleimusike zklmsk	Asia/Srednekolymsk
+uztas	塔什干	乌兹别克斯坦	Asia/Tashkent	West Asia Standard Time	塔什干	Tashkent Tashkent, Uzbekistan uztas UZ 乌兹别克斯坦 tashigan tsg	Asia/Tashkent
+getbs	第比利斯	格鲁吉亚	Asia/Tbilisi	Georgian Standard Time	第比利斯	Tbilisi Tbilisi, Georgia getbs GE 格鲁吉亚 dibilisi dbls	Asia/Tbilisi
+irthr	德黑兰	伊朗	Asia/Tehran	Iran Standard Time	德黑兰	Tehran Iran Tehran, Iran irthr IR 伊朗 deheilan dhl	Asia/Tehran
+btthi	廷布	不丹	Asia/Thimphu	Bangladesh Standard Time	廷布	Thimphu Thimbu Thimphu, Bhutan btthi BT 不丹 tingbu tb	Asia/Thimphu
+jpkyoto	京都	日本	Asia/Tokyo	Tokyo Standard Time	京都	JP 日本 Kyoto jingdu jd	Asia/Tokyo
+jposaka	大阪	日本	Asia/Tokyo	Tokyo Standard Time	大阪	JP 日本 Osaka KIX daban db	Asia/Tokyo
+rutof	托木斯克	俄罗斯	Asia/Tomsk	Tomsk Standard Time	托木斯克	Tomsk Tomsk, Russia rutof RU 俄罗斯 tuomusike tmsk	Asia/Tomsk
+mnuln	乌兰巴托	蒙古	Asia/Ulaanbaatar	Ulaanbaatar Standard Time	乌兰巴托	Ulaanbaatar Ulan Bator Choibalsan Ulaanbaatar (Ulan Bator), Mongolia mnuln MN 蒙古 wulanbatuo wlbt	Asia/Ulaanbaatar
+cnurc	乌鲁木齐	中国	Asia/Urumqi	Central Asia Standard Time	乌鲁木齐	Urumqi Kashgar Ürümqi, China cnurc CN 中国 wulumuqi wlmq	Asia/Urumqi
+ruunera	乌斯内拉	俄罗斯	Asia/Ust-Nera	Vladivostok Standard Time	乌斯内拉	Ust-Nera Ust-Nera Oymyakonsky, Russia ruunera RU 俄罗斯 wusineila wsnl	Asia/Ust-Nera
+lavte	万象	老挝	Asia/Vientiane	SE Asia Standard Time	万象	Vientiane Vientiane, Laos lavte LA 老挝 wanxiang wx	Asia/Vientiane
+ruvvo	海参崴	俄罗斯	Asia/Vladivostok	Vladivostok Standard Time	海参崴	Vladivostok Vladivostok, Russia ruvvo RU 俄罗斯 haishenwei hsw	Asia/Vladivostok
+ruyks	雅库茨克	俄罗斯	Asia/Yakutsk	Yakutsk Standard Time	雅库茨克	Yakutsk Yakutsk, Russia ruyks RU 俄罗斯 yakucike ykck	Asia/Yakutsk
+mmrgn	仰光	缅甸	Asia/Yangon	Myanmar Standard Time	仰光	Rangoon Yangon Yangon (Rangoon), Burma mmrgn MM 缅甸 yangguang yg	Asia/Rangoon
+ruyek	叶卡捷琳堡	俄罗斯	Asia/Yekaterinburg	Ekaterinburg Standard Time	叶卡捷琳堡	Yekaterinburg Yekaterinburg, Russia ruyek RU 俄罗斯 yekajielinbao ykjlb	Asia/Yekaterinburg
+amevn	埃里温	亚美尼亚	Asia/Yerevan	Caucasus Standard Time	埃里温	Yerevan Yerevan, Armenia amevn AM 亚美尼亚 ailiwen alw	Asia/Yerevan
+ptpdl	亚速尔群岛	葡萄牙	Atlantic/Azores	Azores Standard Time	亚速尔群岛	Azores Azores, Portugal ptpdl PT 葡萄牙 yasuerqundao yseqd	Atlantic/Azores
+bmbda	百慕大	百慕大	Atlantic/Bermuda	Atlantic Standard Time	百慕大	Bermuda Bermuda bmbda BM 百慕大 baimuda bmd	Atlantic/Bermuda
+eslpa	加那利	西班牙	Atlantic/Canary	GMT Standard Time	加那利	Canary Canary Islands, Spain eslpa ES 西班牙 jianali jnl	Atlantic/Canary
+cvrai	佛得角	佛得角	Atlantic/Cape_Verde	Cape Verde Standard Time	佛得角	Cape Verde Cape Verde cvrai CV 佛得角 fudejiao fdj	Atlantic/Cape_Verde
+fotho	法罗	法罗群岛	Atlantic/Faroe	GMT Standard Time	法罗	Faeroe Faroe Faroe Islands fotho FO 法罗群岛 faluo fl	Atlantic/Faeroe
+ptfnc	马德拉	葡萄牙	Atlantic/Madeira	GMT Standard Time	马德拉	Madeira Madeira, Portugal ptfnc PT 葡萄牙 madela mdl	Atlantic/Madeira
+isrey	雷克雅未克	冰岛	Atlantic/Reykjavik	Greenwich Standard Time	雷克雅未克	Reykjavik Iceland Reykjavik, Iceland isrey IS 冰岛 leikeyaweike lkywk	Atlantic/Reykjavik
+gsgrv	南乔治亚	南乔治亚和南桑威奇群岛	Atlantic/South_Georgia	UTC-02	南乔治亚	South Georgia South Georgia and the South Sandwich Islands gsgrv GS 南乔治亚和南桑威奇群岛 nanqiaozhiya nqzy	Atlantic/South_Georgia
+shshn	圣赫勒拿	圣赫勒拿	Atlantic/St_Helena	Greenwich Standard Time	圣赫勒拿	St Helena Saint Helena shshn SH 圣赫勒拿 shengheleina shln	Atlantic/St_Helena
+fkpsy	斯坦利	福克兰群岛	Atlantic/Stanley	SA Eastern Standard Time	斯坦利	Stanley Stanley, Falkland Islands fkpsy FK 福克兰群岛 sitanli stl	Atlantic/Stanley
+auadl	阿德莱德	澳大利亚	Australia/Adelaide	Cen. Australia Standard Time	阿德莱德	Adelaide South Adelaide, Australia auadl AU 澳大利亚 adelaide adld	Australia/Adelaide
+aubne	布里斯班	澳大利亚	Australia/Brisbane	E. Australia Standard Time	布里斯班	Brisbane Queensland Brisbane, Australia aubne AU 澳大利亚 bulisiban blsb	Australia/Brisbane
+aubhq	布罗肯希尔	澳大利亚	Australia/Broken_Hill	Cen. Australia Standard Time	布罗肯希尔	Broken Hill Yancowinna Broken Hill, Australia aubhq AU 澳大利亚 buluokenxier blkxe	Australia/Broken_Hill
+audrw	达尔文	澳大利亚	Australia/Darwin	AUS Central Standard Time	达尔文	Darwin North Darwin, Australia audrw AU 澳大利亚 daerwen dew	Australia/Darwin
+aueuc	尤克拉	澳大利亚	Australia/Eucla	Aus Central W. Standard Time	尤克拉	Eucla Eucla, Australia aueuc AU 澳大利亚 youkela ykl	Australia/Eucla
+auhba	霍巴特	澳大利亚	Australia/Hobart	Tasmania Standard Time	霍巴特	Hobart Tasmania Currie Hobart, Australia auhba AU 澳大利亚 huobate hbt	Australia/Hobart
+auldc	林德曼	澳大利亚	Australia/Lindeman	E. Australia Standard Time	林德曼	Lindeman Lindeman Island, Australia auldc AU 澳大利亚 lindeman ldm	Australia/Lindeman
+auldh	豪勋爵岛	澳大利亚	Australia/Lord_Howe	Lord Howe Standard Time	豪勋爵岛	Lord Howe LHI Lord Howe Island, Australia 豪勋爵岛 豪勋爵 Lord Howe auldh AU 澳大利亚 haoxunjuedao hxjd	Australia/Lord_Howe
+aumel	墨尔本	澳大利亚	Australia/Melbourne	AUS Eastern Standard Time	墨尔本	Melbourne Victoria Melbourne, Australia aumel AU 澳大利亚 moerben meb	Australia/Melbourne
+auper	珀斯	澳大利亚	Australia/Perth	W. Australia Standard Time	珀斯	Perth West Perth, Australia auper AU 澳大利亚 posi ps	Australia/Perth
+auscanberra	堪培拉	澳大利亚	Australia/Sydney	AUS Eastern Standard Time	堪培拉	AU 澳大利亚 Canberra CBR kanpeila kpl	Australia/Sydney
+nlams	阿姆斯特丹	荷兰	Europe/Amsterdam	W. Europe Standard Time	阿姆斯特丹	Amsterdam Amsterdam, Netherlands nlams NL 荷兰 amusitedan amstd	Europe/Amsterdam
+adalv	安道尔	安道尔	Europe/Andorra	W. Europe Standard Time	安道尔	Andorra Andorra adalv AD 安道尔 andaoer ade	Europe/Andorra
+ruasf	阿斯特拉罕	俄罗斯	Europe/Astrakhan	Astrakhan Standard Time	阿斯特拉罕	Astrakhan Astrakhan, Russia ruasf RU 俄罗斯 asitelahan astlh	Europe/Astrakhan
+grath	雅典	希腊	Europe/Athens	GTB Standard Time	雅典	Athens EET Athens, Greece grath GR 希腊 yadian yd	Europe/Athens
+rsbeg	贝尔格莱德	塞尔维亚	Europe/Belgrade	Central Europe Standard Time	贝尔格莱德	Belgrade Belgrade, Serbia rsbeg RS 塞尔维亚 beiergelaide begld	Europe/Belgrade
+defrankfurt	法兰克福	德国	Europe/Berlin	W. Europe Standard Time	法兰克福	DE 德国 Frankfurt FRA falankefu flkf	Europe/Berlin
+demunich	慕尼黑	德国	Europe/Berlin	W. Europe Standard Time	慕尼黑	DE 德国 Munich MUC munihei mnh	Europe/Berlin
+skbts	布拉迪斯拉发	斯洛伐克	Europe/Bratislava	Central Europe Standard Time	布拉迪斯…	Bratislava Bratislava, Slovakia skbts SK 斯洛伐克 buladisilafa bldslf	Europe/Bratislava
+bebru	布鲁塞尔	比利时	Europe/Brussels	Romance Standard Time	布鲁塞尔	Brussels CET MET Brussels, Belgium bebru BE 比利时 bulusaier blse	Europe/Brussels
+robuh	布加勒斯特	罗马尼亚	Europe/Bucharest	GTB Standard Time	布加勒斯特	Bucharest Bucharest, Romania robuh RO 罗马尼亚 bujialeisite bjlst	Europe/Bucharest
+hubud	布达佩斯	匈牙利	Europe/Budapest	Central Europe Standard Time	布达佩斯	Budapest Budapest, Hungary hubud HU 匈牙利 budapeisi bdps	Europe/Budapest
+debsngn	布辛根	德国	Europe/Busingen	W. Europe Standard Time	布辛根	Busingen Busingen, Germany debsngn DE 德国 buxingen bxg	Europe/Busingen
+mdkiv	基希讷乌	摩尔多瓦	Europe/Chisinau	E. Europe Standard Time	基希讷乌	Chisinau Tiraspol Chişinău, Moldova mdkiv MD 摩尔多瓦 jixinewu jxnw	Europe/Chisinau
+dkcph	哥本哈根	丹麦	Europe/Copenhagen	Romance Standard Time	哥本哈根	Copenhagen Copenhagen, Denmark dkcph DK 丹麦 gebenhagen gbhg	Europe/Copenhagen
+iedub	都柏林	爱尔兰	Europe/Dublin	GMT Standard Time	都柏林	Dublin Eire Dublin, Ireland iedub IE 爱尔兰 doubolin dbl	Europe/Dublin
+gigib	直布罗陀	直布罗陀	Europe/Gibraltar	W. Europe Standard Time	直布罗陀	Gibraltar Gibraltar gigib GI 直布罗陀 zhibuluotuo zblt	Europe/Gibraltar
+gggci	根西岛	根西岛	Europe/Guernsey	GMT Standard Time	根西岛	Guernsey Guernsey gggci GG 根西岛 genxidao gxd	Europe/Guernsey
+fiespoo	埃斯波	芬兰	Europe/Helsinki	FLE Standard Time	埃斯波	FI 芬兰 Espoo aisibo asb	Europe/Helsinki
+finoulu	奥卢	芬兰	Europe/Helsinki	FLE Standard Time	奥卢	FI 芬兰 Oulu OUL aolu al	Europe/Helsinki
+fitampere	坦佩雷	芬兰	Europe/Helsinki	FLE Standard Time	坦佩雷	FI 芬兰 Tampere TMP tanpeilei tpl	Europe/Helsinki
+fiturku	图尔库	芬兰	Europe/Helsinki	FLE Standard Time	图尔库	FI 芬兰 Turku TKU tuerku tek	Europe/Helsinki
+imdgs	马恩岛	马恩岛	Europe/Isle_of_Man	GMT Standard Time	马恩岛	Isle of Man Isle of Man imdgs IM 马恩岛 maendao med	Europe/Isle_of_Man
+trist	伊斯坦布尔	土耳其	Europe/Istanbul	Turkey Standard Time	伊斯坦布尔	Istanbul Istanbul Turkey Istanbul, Türkiye trist TR 土耳其 yisitanbuer ystbe	Europe/Istanbul
+jesth	泽西岛	泽西岛	Europe/Jersey	GMT Standard Time	泽西岛	Jersey Jersey jesth JE 泽西岛 zexidao zxd	Europe/Jersey
+rukgd	加里宁格勒	俄罗斯	Europe/Kaliningrad	Kaliningrad Standard Time	加里宁格勒	Kaliningrad Kaliningrad, Russia rukgd RU 俄罗斯 jialininggelei jlngl	Europe/Kaliningrad
+rukvx	基洛夫	俄罗斯	Europe/Kirov	Russian Standard Time	基洛夫	Kirov Kirov, Russia rukvx RU 俄罗斯 jiluofu jlf	Europe/Kirov
+uaiev	基辅	乌克兰	Europe/Kyiv	FLE Standard Time	基辅	Kiev Kyiv Zaporozhye Uzhgorod Kyiv, Ukraine uaiev UA 乌克兰 jifu jf	Europe/Kiev
+ptlis	里斯本	葡萄牙	Europe/Lisbon	GMT Standard Time	里斯本	Lisbon Portugal WET Lisbon, Portugal ptlis PT 葡萄牙 lisiben lsb	Europe/Lisbon
+silju	卢布尔雅那	斯洛文尼亚	Europe/Ljubljana	Central Europe Standard Time	卢布尔雅那	Ljubljana Ljubljana, Slovenia silju SI 斯洛文尼亚 lubueryana lbeyn	Europe/Ljubljana
+gbedinburgh	爱丁堡	英国	Europe/London	GMT Standard Time	爱丁堡	GB 英国 Edinburgh EDI aidingbao adb	Europe/London
+gbmanchester	曼彻斯特	英国	Europe/London	GMT Standard Time	曼彻斯特	GB 英国 Manchester MAN manchesite mcst	Europe/London
+lulux	卢森堡	卢森堡	Europe/Luxembourg	W. Europe Standard Time	卢森堡	Luxembourg Luxembourg lulux LU 卢森堡 lusenbao lsb	Europe/Luxembourg
+esbcn	巴塞罗那	西班牙	Europe/Madrid	Romance Standard Time	巴塞罗那	ES 西班牙 Barcelona BCN basailuona bsln	Europe/Madrid
+esmad	马德里	西班牙	Europe/Madrid	Romance Standard Time	马德里	Madrid Madrid, Spain esmad ES 西班牙 madeli mdl	Europe/Madrid
+mtmla	马耳他	马耳他	Europe/Malta	W. Europe Standard Time	马耳他	Malta Malta mtmla MT 马耳他 maerta met	Europe/Malta
+fimhq	玛丽港	奥兰群岛	Europe/Mariehamn	FLE Standard Time	玛丽港	Mariehamn Mariehamn, Åland, Finland fimhq AX 奥兰群岛 maligang mlg	Europe/Mariehamn
+bymsq	明斯克	白俄罗斯	Europe/Minsk	Belarus Standard Time	明斯克	Minsk Minsk, Belarus bymsq BY 白俄罗斯 mingsike msk	Europe/Minsk
+mcmon	摩纳哥	摩纳哥	Europe/Monaco	W. Europe Standard Time	摩纳哥	Monaco Monaco mcmon MC 摩纳哥 monage mng	Europe/Monaco
+ruled	圣彼得堡	俄罗斯	Europe/Moscow	Russian Standard Time	圣彼得堡	RU 俄罗斯 Saint Petersburg LED shengbidebao sbdb	Europe/Moscow
+rumow	莫斯科	俄罗斯	Europe/Moscow	Russian Standard Time	莫斯科	Moscow W-SU Moscow, Russia rumow RU 俄罗斯 mosike msk	Europe/Moscow
+noosl	奥斯陆	挪威	Europe/Oslo	W. Europe Standard Time	奥斯陆	Oslo Oslo, Norway noosl NO 挪威 aosilu asl	Europe/Oslo
+metgd	波德戈里察	黑山	Europe/Podgorica	Central Europe Standard Time	波德戈里察	Podgorica Podgorica, Montenegro metgd ME 黑山 bodegelicha bdglc	Europe/Podgorica
+czprg	布拉格	捷克	Europe/Prague	Central Europe Standard Time	布拉格	Prague Prague, Czech Republic czprg CZ 捷克 bulage blg	Europe/Prague
+lvrix	里加	拉脱维亚	Europe/Riga	FLE Standard Time	里加	Riga Riga, Latvia lvrix LV 拉脱维亚 lijia lj	Europe/Riga
+itmil	米兰	意大利	Europe/Rome	W. Europe Standard Time	米兰	IT 意大利 Milan MXP milan ml	Europe/Rome
+itrom	罗马	意大利	Europe/Rome	W. Europe Standard Time	罗马	Rome Rome, Italy itrom IT 意大利 luoma lm	Europe/Rome
+rukuf	萨马拉	俄罗斯	Europe/Samara	Russia Time Zone 3	萨马拉	Samara Samara, Russia rukuf RU 俄罗斯 samala sml	Europe/Samara
+smsai	圣马力诺	圣马力诺	Europe/San_Marino	W. Europe Standard Time	圣马力诺	San Marino San Marino smsai SM 圣马力诺 shengmalinuo smln	Europe/San_Marino
+basjj	萨拉热窝	波斯尼亚和黑塞哥维那	Europe/Sarajevo	Central European Standard Time	萨拉热窝	Sarajevo Sarajevo, Bosnia and Herzegovina basjj BA 波斯尼亚和黑塞哥维那 salarewo slrw	Europe/Sarajevo
+rurtw	萨拉托夫	俄罗斯	Europe/Saratov	Saratov Standard Time	萨拉托夫	Saratov Saratov, Russia rurtw RU 俄罗斯 salatuofu sltf	Europe/Saratov
+uasip	辛菲罗波尔	乌克兰	Europe/Simferopol	Russian Standard Time	辛菲罗波尔	Simferopol Simferopol, Ukraine uasip UA 乌克兰 xinfeiluoboer xflbe	Europe/Simferopol
+mkskp	斯科普里	北马其顿	Europe/Skopje	Central European Standard Time	斯科普里	Skopje Skopje, Macedonia mkskp MK 北马其顿 sikepuli skpl	Europe/Skopje
+bgsof	索非亚	保加利亚	Europe/Sofia	FLE Standard Time	索非亚	Sofia Sofia, Bulgaria bgsof BG 保加利亚 suofeiya sfy	Europe/Sofia
+sesto	斯德哥尔摩	瑞典	Europe/Stockholm	W. Europe Standard Time	斯德哥尔摩	Stockholm Stockholm, Sweden sesto SE 瑞典 sidegeermo sdgem	Europe/Stockholm
+eetll	塔林	爱沙尼亚	Europe/Tallinn	FLE Standard Time	塔林	Tallinn Tallinn, Estonia eetll EE 爱沙尼亚 talin tl	Europe/Tallinn
+altia	地拉那	阿尔巴尼亚	Europe/Tirane	Central Europe Standard Time	地拉那	Tirane Tirane, Albania altia AL 阿尔巴尼亚 dilana dln	Europe/Tirane
+ruuly	乌里扬诺夫斯克	俄罗斯	Europe/Ulyanovsk	Astrakhan Standard Time	乌里扬诺…	Ulyanovsk Ulyanovsk, Russia ruuly RU 俄罗斯 wuliyangnuofusike wlynfsk	Europe/Ulyanovsk
+livdz	瓦杜兹	列支敦士登	Europe/Vaduz	W. Europe Standard Time	瓦杜兹	Vaduz Vaduz, Liechtenstein livdz LI 列支敦士登 waduzi wdz	Europe/Vaduz
+vavat	梵蒂冈	梵蒂冈	Europe/Vatican	W. Europe Standard Time	梵蒂冈	Vatican Vatican City vavat VA 梵蒂冈 fandigang fdg	Europe/Vatican
+atvie	维也纳	奥地利	Europe/Vienna	W. Europe Standard Time	维也纳	Vienna Vienna, Austria atvie AT 奥地利 weiyena wyn	Europe/Vienna
+ltvno	维尔纽斯	立陶宛	Europe/Vilnius	FLE Standard Time	维尔纽斯	Vilnius Vilnius, Lithuania ltvno LT 立陶宛 weierniusi wens	Europe/Vilnius
+ruvog	伏尔加格勒	俄罗斯	Europe/Volgograd	Volgograd Standard Time	伏尔加格勒	Volgograd Volgograd, Russia ruvog RU 俄罗斯 fuerjiagelei fejgl	Europe/Volgograd
+plwaw	华沙	波兰	Europe/Warsaw	Central European Standard Time	华沙	Warsaw Poland Warsaw, Poland plwaw PL 波兰 huasha hs	Europe/Warsaw
+hrzag	萨格勒布	克罗地亚	Europe/Zagreb	Central European Standard Time	萨格勒布	Zagreb Zagreb, Croatia hrzag HR 克罗地亚 sageleibu sglb	Europe/Zagreb
+chgeneva	日内瓦	瑞士	Europe/Zurich	W. Europe Standard Time	日内瓦	CH 瑞士 Geneva GVA rineiwa rnw	Europe/Zurich
+chzrh	苏黎世	瑞士	Europe/Zurich	W. Europe Standard Time	苏黎世	Zurich Zurich, Switzerland chzrh CH 瑞士 sulishi sls	Europe/Zurich
+mgtnr	安塔那那利佛	马达加斯加	Indian/Antananarivo	E. Africa Standard Time	安塔那那…	Antananarivo Antananarivo, Madagascar mgtnr MG 马达加斯加 antananalifu atnnlf	Indian/Antananarivo
+iodga	查戈斯	英属印度洋领地	Indian/Chagos	Central Asia Standard Time	查戈斯	Chagos Chagos Archipelago iodga IO 英属印度洋领地 chagesi cgs	Indian/Chagos
+cxxch	圣诞岛	圣诞岛	Indian/Christmas	SE Asia Standard Time	圣诞岛	Christmas Christmas Island cxxch CX 圣诞岛 shengdandao sdd	Indian/Christmas
+cccck	可可斯	科科斯（基林）群岛	Indian/Cocos	Myanmar Standard Time	可可斯	Cocos Cocos (Keeling) Islands cccck CC 科科斯（基林）群岛 kekesi kks	Indian/Cocos
+kmyva	科摩罗	科摩罗	Indian/Comoro	E. Africa Standard Time	科摩罗	Comoro Comoros kmyva KM 科摩罗 kemoluo kml	Indian/Comoro
+tfpfr	凯尔盖朗	法属南部领地	Indian/Kerguelen	West Asia Standard Time	凯尔盖朗	Kerguelen Kerguelen Islands, French Southern Territories tfpfr TF 法属南部领地 kaiergailang kegl	Indian/Kerguelen
+scmaw	马埃岛	塞舌尔	Indian/Mahe	Mauritius Standard Time	马埃岛	Mahe Mahé, Seychelles scmaw SC 塞舌尔 maaidao mad	Indian/Mahe
+mvmle	马尔代夫	马尔代夫	Indian/Maldives	West Asia Standard Time	马尔代夫	Maldives Maldives mvmle MV 马尔代夫 maerdaifu medf	Indian/Maldives
+muplu	毛里求斯	毛里求斯	Indian/Mauritius	Mauritius Standard Time	毛里求斯	Mauritius Mauritius muplu MU 毛里求斯 maoliqiusi mlqs	Indian/Mauritius
+ytmam	马约特	马约特	Indian/Mayotte	E. Africa Standard Time	马约特	Mayotte Mayotte ytmam YT 马约特 mayuete myt	Indian/Mayotte
+rereu	留尼汪	留尼汪	Indian/Reunion	Mauritius Standard Time	留尼汪	Reunion Réunion rereu RE 留尼汪 liuniwang lnw	Indian/Reunion
+wsapw	阿皮亚	萨摩亚	Pacific/Apia	Samoa Standard Time	阿皮亚	Apia Apia, Samoa wsapw WS 萨摩亚 apiya apy	Pacific/Apia
+nzwellington	惠灵顿	新西兰	Pacific/Auckland	New Zealand Standard Time	惠灵顿	NZ 新西兰 Wellington WLG huilingdun hld	Pacific/Auckland
+pgraw	布干维尔	巴布亚新几内亚	Pacific/Bougainville	Bougainville Standard Time	布干维尔	Bougainville Bougainville, Papua New Guinea pgraw PG 巴布亚新几内亚 buganweier bgwe	Pacific/Bougainville
+nzcht	查塔姆	新西兰	Pacific/Chatham	Chatham Islands Standard Time	查塔姆	Chatham NZ-CHAT Chatham Islands, New Zealand nzcht NZ 新西兰 chatamu ctm	Pacific/Chatham
+fmtkk	特鲁克群岛	密克罗尼西亚	Pacific/Chuuk	West Pacific Standard Time	特鲁克群岛	Truk Chuuk Yap Chuuk, Micronesia fmtkk FM 密克罗尼西亚 telukequndao tlkqd	Pacific/Truk
+clipc	复活节岛	智利	Pacific/Easter	Easter Island Standard Time	复活节岛	Easter EasterIsland Easter Island, Chile clipc CL 智利 fuhuojiedao fhjd	Pacific/Easter
+vuvli	埃法特	瓦努阿图	Pacific/Efate	Central Pacific Standard Time	埃法特	Efate Efate, Vanuatu vuvli VU 瓦努阿图 aifate aft	Pacific/Efate
+tkfko	法考福	托克劳	Pacific/Fakaofo	UTC+13	法考福	Fakaofo Fakaofo, Tokelau tkfko TK 托克劳 fakaofu fkf	Pacific/Fakaofo
+fjsuv	斐济	斐济	Pacific/Fiji	Fiji Standard Time	斐济	Fiji Fiji fjsuv FJ 斐济 feiji fj	Pacific/Fiji
+tvfun	富纳富提	图瓦卢	Pacific/Funafuti	UTC+12	富纳富提	Funafuti Funafuti, Tuvalu tvfun TV 图瓦卢 funafuti fnft	Pacific/Funafuti
+ecgps	科隆群岛	厄瓜多尔	Pacific/Galapagos	Central America Standard Time	科隆群岛	Galapagos Galápagos Islands, Ecuador ecgps EC 厄瓜多尔 kelongqundao klqd	Pacific/Galapagos
+pfgmr	甘比尔	法属波利尼西亚	Pacific/Gambier	UTC-09	甘比尔	Gambier Gambiera Islands, French Polynesia pfgmr PF 法属波利尼西亚 ganbier gbe	Pacific/Gambier
+sbhir	瓜达尔卡纳尔	所罗门群岛	Pacific/Guadalcanal	Central Pacific Standard Time	瓜达尔卡…	Guadalcanal Guadalcanal, Solomon Islands sbhir SB 所罗门群岛 guadaerkanaer gdekne	Pacific/Guadalcanal
+gugum	关岛	关岛	Pacific/Guam	West Pacific Standard Time	关岛	Guam Guam gugum GU 关岛 guandao gd	Pacific/Guam
+ushnl	檀香山	美国	Pacific/Honolulu	Hawaiian Standard Time	檀香山	Honolulu Hawaii Johnston HST Honolulu, United States 夏威夷 火奴鲁鲁 HNL ushnl US 美国 tanxiangshan txs	Pacific/Honolulu
+kipho	坎顿岛	基里巴斯	Pacific/Kanton	UTC+13	坎顿岛	Enderbury Kanton Enderbury Island, Kiribati kipho KI 基里巴斯 kandundao kdd	Pacific/Enderbury
+kicxi	基里地马地岛	基里巴斯	Pacific/Kiritimati	Line Islands Standard Time	基里地马	Kiritimati Kiritimati, Kiribati 圣诞岛 基里蒂马蒂岛 kicxi KI 基里巴斯 jilidimadidao jldmdd	Pacific/Kiritimati
+fmksa	库赛埃	密克罗尼西亚	Pacific/Kosrae	Central Pacific Standard Time	库赛埃	Kosrae Kosrae, Micronesia fmksa FM 密克罗尼西亚 kusaiai ksa	Pacific/Kosrae
+mhkwa	夸贾林	马绍尔群岛	Pacific/Kwajalein	UTC+12	夸贾林	Kwajalein Kwajalein Kwajalein, Marshall Islands mhkwa MH 马绍尔群岛 kuajialin kjl	Pacific/Kwajalein
+mhmaj	马朱罗	马绍尔群岛	Pacific/Majuro	UTC+12	马朱罗	Majuro Majuro, Marshall Islands mhmaj MH 马绍尔群岛 mazhuluo mzl	Pacific/Majuro
+pfnhv	马克萨斯	法属波利尼西亚	Pacific/Marquesas	Marquesas Standard Time	马克萨斯	Marquesas Marquesas Islands, French Polynesia pfnhv PF 法属波利尼西亚 makesasi mkss	Pacific/Marquesas
+ummdy	中途岛	美国本土外小岛屿	Pacific/Midway	UTC-11	中途岛	Midway Midway Islands, U.S. Minor Outlying Islands ummdy UM 美国本土外小岛屿 zhongtudao ztd	Pacific/Midway
+nrinu	瑙鲁	瑙鲁	Pacific/Nauru	UTC+12	瑙鲁	Nauru Nauru nrinu NR 瑙鲁 naolu nl	Pacific/Nauru
+nuiue	纽埃	纽埃	Pacific/Niue	UTC-11	纽埃	Niue Niue nuiue NU 纽埃 niuai na	Pacific/Niue
+nfnlk	诺福克	诺福克岛	Pacific/Norfolk	Norfolk Standard Time	诺福克	Norfolk Norfolk Island nfnlk NF 诺福克岛 nuofuke nfk	Pacific/Norfolk
+ncnou	努美阿	新喀里多尼亚	Pacific/Noumea	Central Pacific Standard Time	努美阿	Noumea Noumea, New Caledonia ncnou NC 新喀里多尼亚 numeia nma	Pacific/Noumea
+asppg	帕果帕果	美属萨摩亚	Pacific/Pago_Pago	UTC-11	帕果帕果	Pago Pago Samoa Samoa Pago Pago, American Samoa asppg AS 美属萨摩亚 paguopaguo pgpg	Pacific/Pago_Pago
+pwror	帕劳	帕劳	Pacific/Palau	Tokyo Standard Time	帕劳	Palau Palau pwror PW 帕劳 palao pl	Pacific/Palau
+pnpcn	皮特凯恩	皮特凯恩群岛	Pacific/Pitcairn	UTC-08	皮特凯恩	Pitcairn Pitcairn Islands pnpcn PN 皮特凯恩群岛 pitekaien ptke	Pacific/Pitcairn
+fmpni	波纳佩岛	密克罗尼西亚	Pacific/Pohnpei	Central Pacific Standard Time	波纳佩岛	Ponape Pohnpei Pohnpei, Micronesia fmpni FM 密克罗尼西亚 bonapeidao bnpd	Pacific/Ponape
+pgpom	莫尔兹比港	巴布亚新几内亚	Pacific/Port_Moresby	West Pacific Standard Time	莫尔兹比港	Port Moresby Port Moresby, Papua New Guinea pgpom PG 巴布亚新几内亚 moerzibigang mezbg	Pacific/Port_Moresby
+ckrar	拉罗汤加	库克群岛	Pacific/Rarotonga	Hawaiian Standard Time	拉罗汤加	Rarotonga Rarotonga, Cook Islands ckrar CK 库克群岛 laluotangjia lltj	Pacific/Rarotonga
+mpspn	塞班	北马里亚纳群岛	Pacific/Saipan	West Pacific Standard Time	塞班	Saipan Saipan, Northern Mariana Islands mpspn MP 北马里亚纳群岛 saiban sb	Pacific/Saipan
+pfppt	塔希提	法属波利尼西亚	Pacific/Tahiti	Hawaiian Standard Time	塔希提	Tahiti Tahiti, French Polynesia pfppt PF 法属波利尼西亚 taxiti txt	Pacific/Tahiti
+kitrw	塔拉瓦	基里巴斯	Pacific/Tarawa	UTC+12	塔拉瓦	Tarawa Tarawa, Kiribati kitrw KI 基里巴斯 talawa tlw	Pacific/Tarawa
+totbu	东加塔布	汤加	Pacific/Tongatapu	Tonga Standard Time	东加塔布	Tongatapu Tongatapu, Tonga totbu TO 汤加 dongjiatabu djtb	Pacific/Tongatapu
+umawk	威克	美国本土外小岛屿	Pacific/Wake	UTC+12	威克	Wake Wake Island, U.S. Minor Outlying Islands umawk UM 美国本土外小岛屿 weike wk	Pacific/Wake
+wfmau	瓦利斯	瓦利斯和富图纳	Pacific/Wallis	UTC+12	瓦利斯	Wallis Wallis Islands, Wallis and Futuna wfmau WF 瓦利斯和富图纳 walisi wls	Pacific/Wallis

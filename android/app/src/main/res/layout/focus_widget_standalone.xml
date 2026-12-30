@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/workspace_widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/workspace_widget_background" android:orientation="vertical"
+    android:paddingStart="13dp" android:paddingEnd="13dp" android:paddingTop="11dp" android:paddingBottom="11dp">
+    <TextView android:id="@+id/workspace_content_heading" style="@style/WorkspaceWidgetTitle" android:layout_width="match_parent" android:layout_height="24dp" android:text="@string/workspace_widget_focus_label" />
+    <Chronometer android:id="@+id/workspace_focus_clock" style="@style/WorkspaceWidgetClock" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:textSize="44sp" android:autoSizeMaxTextSize="44sp" android:autoSizeMinTextSize="20sp" android:format="%s" />
+    <TextView android:id="@+id/workspace_focus_value" style="@style/WorkspaceWidgetClock" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:textSize="44sp" android:autoSizeMaxTextSize="44sp" android:autoSizeMinTextSize="20sp" android:text="25:00" android:visibility="gone" />
+    <TextView android:id="@+id/workspace_focus_hint" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="18dp" android:gravity="center" android:text="专注 · 第1段" />
+    <TextView android:id="@+id/workspace_focus_detail" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="18dp" android:gravity="center" android:text="本段目标 25 分钟" />
+    <TextView android:id="@+id/workspace_focus_toggle" style="@style/WorkspaceWidgetTitle" android:layout_width="match_parent" android:layout_height="36dp" android:gravity="center" android:background="@drawable/focus_widget_action_background" android:textColor="#FFFFFF" android:text="@string/workspace_widget_begin" />
+    <ProgressBar android:id="@+id/workspace_focus_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="3dp" android:layout_marginTop="5dp" android:max="1000" android:progressTint="#176D67" android:progressBackgroundTint="#E7F1EB" />
+</LinearLayout>

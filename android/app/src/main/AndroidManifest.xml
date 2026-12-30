@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <application android:name=".ShixuApplication" android:allowBackup="true" android:fullBackupContent="@xml/workspace_backup_rules" android:dataExtractionRules="@xml/workspace_data_extraction_rules" android:label="时序" android:icon="@drawable/ic_launcher" android:theme="@style/AppTheme" android:supportsRtl="true" android:usesCleartextTraffic="false">
+        <activity android:name=".ClockCityActivity" android:exported="false" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".WidgetGalleryActivity" android:exported="false" />
+        <receiver android:name=".WidgetPinReceiver" android:exported="false" />
+        <receiver android:name=".CompactMetadataRefreshReceiver" android:exported="false" />
+        <receiver android:name=".StripClockWidgetProvider" android:exported="false" android:label="@string/widget_strip_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_strip_info"/>
+        </receiver>
+        <receiver android:name=".CompactClockWidgetProvider" android:exported="false" android:label="@string/widget_compact_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_compact_info"/>
+        </receiver>
+        <receiver android:name=".VerticalClockWidgetProvider" android:exported="false" android:label="@string/widget_vertical_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_vertical_info"/>
+        </receiver>
+        <receiver android:name=".DarkClockWidgetProvider" android:exported="false" android:label="@string/widget_dark_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_dark_info"/>
+        </receiver>
+        <receiver android:name=".FocusAlarmReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+            </intent-filter>
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+        </receiver>
+        <receiver android:name=".WorkspaceCompactWidgetProvider" android:exported="false" android:label="@string/workspace_widget_compact_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/workspace_compact_info"/>
+        </receiver>
+        <receiver android:name=".WorkspaceLargeWidgetProvider" android:exported="false" android:label="@string/workspace_widget_large_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/workspace_large_info"/>
+        </receiver>
+        <receiver android:name=".FocusWidgetProvider" android:exported="false" android:label="@string/workspace_widget_focus_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/focus_standalone_info"/>
+        </receiver>
+        <receiver android:name=".WorkspaceWidgetActionReceiver" android:exported="false" />
+        <receiver android:name=".FocusStripWidgetProvider" android:exported="false" android:label="@string/workspace_widget_focus_strip_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.LOCALE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/focus_strip_info"/>
+        </receiver>
+        <activity android:name=".WorkspaceWidgetConfigActivity" android:exported="true">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".WorkspaceActivity" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

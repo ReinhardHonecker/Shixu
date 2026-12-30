@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/workspace_widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/workspace_widget_background" android:orientation="vertical"
+    android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="13dp" android:paddingBottom="13dp">
+    <include layout="@layout/workspace_widget_clock_header" />
+    <TextView android:id="@+id/workspace_content_heading" style="@style/WorkspaceWidgetTitle" android:layout_width="match_parent" android:layout_height="29dp" android:text="@string/workspace_widget_agenda_label" />
+    <LinearLayout android:id="@+id/workspace_week_strip" android:layout_width="match_parent" android:layout_height="33dp" android:orientation="horizontal" android:baselineAligned="false">
+        <TextView android:id="@+id/workspace_week_0" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_1" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_2" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_3" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_4" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_5" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <TextView android:id="@+id/workspace_week_6" style="@style/WorkspaceWidgetDay" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/workspace_agenda_content" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" />
+    <LinearLayout android:id="@+id/workspace_focus_host" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:visibility="gone">
+        <include layout="@layout/workspace_widget_focus_content_large" />
+    </LinearLayout>
+    <TextView android:id="@+id/workspace_footer" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="19dp" android:text="点击查看完整工作台" />
+</LinearLayout>

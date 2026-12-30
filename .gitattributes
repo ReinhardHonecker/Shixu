@@ -1,0 +1,7 @@
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=lf
+*.jar binary
+*.ico binary
+/shared/clock-data/transitions.bin binary
+*.tsv text eol=lf

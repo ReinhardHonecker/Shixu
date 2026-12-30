@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/workspace_widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/workspace_widget_background" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingStart="12dp" android:paddingEnd="10dp" android:paddingTop="6dp" android:paddingBottom="6dp"
+    android:baselineAligned="false">
+    <LinearLayout android:layout_width="74dp" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:paddingEnd="6dp">
+        <TextView android:id="@+id/workspace_content_heading" style="@style/WorkspaceWidgetCity" android:layout_width="match_parent" android:layout_height="15dp" android:textSize="11sp" android:autoSizeMaxTextSize="11sp" android:text="@string/workspace_widget_focus_label" />
+        <TextView android:id="@+id/workspace_focus_hint" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="13dp" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:autoSizeStepGranularity="1sp" android:text="第 1/4 段" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:paddingEnd="8dp">
+        <Chronometer android:id="@+id/workspace_focus_clock" style="@style/WorkspaceWidgetClock" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="38sp" android:autoSizeMaxTextSize="38sp" android:autoSizeMinTextSize="14sp" android:format="%s" />
+        <TextView android:id="@+id/workspace_focus_value" style="@style/WorkspaceWidgetClock" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="38sp" android:autoSizeMaxTextSize="38sp" android:autoSizeMinTextSize="14sp" android:text="25:00" android:visibility="gone" />
+        <TextView android:id="@+id/workspace_focus_detail" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" />
+        <ProgressBar android:id="@+id/workspace_focus_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="1dp" android:max="1000" android:visibility="gone" />
+    </LinearLayout>
+    <TextView android:id="@+id/workspace_focus_toggle" style="@style/WorkspaceWidgetTitle" android:layout_width="58dp" android:layout_height="match_parent" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:gravity="center" android:background="@drawable/focus_widget_action_background" android:textColor="#FFFFFF" android:text="@string/workspace_widget_begin" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" />
+</LinearLayout>

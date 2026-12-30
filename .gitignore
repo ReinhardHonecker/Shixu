@@ -1,0 +1,46 @@
+# Local signing material and credentials
+**/.signing/
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+**/*.key
+**/.env
+**/.env.*
+**/local.properties
+**/planner.xml
+**/planner.previous.xml
+**/planner.xml.damaged-*.bak
+**/.planner-*.tmp
+**/.shixu-*.tmp
+**/focus.state*
+**/widget-preview.settings*
+**/clock-cities.txt
+**/clock-cities.txt.*.tmp
+**/__pycache__/
+
+# Build products and local runtimes
+**/.gradle/
+**/build/
+**/dist/
+**/bin/
+**/*.class
+**/*.exe
+**/*.apk
+/android/tests/emulator/
+
+# Local delivery, device evidence, original recovery and session records
+/release/
+/local-records/
+/design/
+/recovered-original/
+/VERIFICATION.md
+/design-qa.md
+/delivery-manifest.json
+/deepseek-*-path.txt
+
+# Machine-oriented notes; portable documentation is in docs/BUILDING.md
+/android/README.md
+/desktop/README.md
+# Decompiled project metadata is superseded by the tested build.ps1 path
+/desktop/source/TriTime.csproj

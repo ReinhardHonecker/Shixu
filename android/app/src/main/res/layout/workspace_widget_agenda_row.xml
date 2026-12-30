@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/workspace_agenda_row" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
+    <TextView android:id="@+id/workspace_row_title" style="@style/WorkspaceWidgetTitle" android:layout_width="match_parent" android:layout_height="20dp" android:text="@string/workspace_widget_empty" />
+    <TextView android:id="@+id/workspace_row_detail" style="@style/WorkspaceWidgetMeta" android:layout_width="match_parent" android:layout_height="16dp" android:text="@string/workspace_widget_open" />
+</LinearLayout>

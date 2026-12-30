@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_background_light" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="4dp" android:paddingBottom="4dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_marginEnd="5dp" android:orientation="vertical" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="14dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/clock_city_first" style="@style/WidgetCity" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:text="@string/widget_region_china" android:textColor="#9A672D" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:ellipsize="end" />
+            <TextClock android:id="@+id/date_china" style="@style/WidgetDate" android:layout_width="28dp" android:layout_height="match_parent"
+                android:gravity="end|center_vertical" android:timeZone="Asia/Shanghai" android:format12Hour="MM/dd" android:format24Hour="MM/dd" />
+        </LinearLayout>
+        <TextClock android:id="@+id/clock_china" style="@style/WidgetClock" android:layout_width="match_parent" android:layout_height="44dp"
+            android:gravity="center" android:timeZone="Asia/Shanghai" android:format12Hour="HH:mm" android:format24Hour="HH:mm" />
+    </LinearLayout>
+    <TextView android:layout_width="1dp" android:layout_height="58dp" android:background="#DDE5DE" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:orientation="vertical" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="14dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/clock_city_second" style="@style/WidgetCity" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:text="@string/widget_region_finland" android:textColor="#176D67" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:ellipsize="end" />
+            <TextClock android:id="@+id/date_finland" style="@style/WidgetDate" android:layout_width="28dp" android:layout_height="match_parent"
+                android:gravity="end|center_vertical" android:timeZone="Europe/Helsinki" android:format12Hour="MM/dd" android:format24Hour="MM/dd" />
+        </LinearLayout>
+        <TextClock android:id="@+id/clock_finland" style="@style/WidgetClock" android:layout_width="match_parent" android:layout_height="44dp"
+            android:gravity="center" android:timeZone="Europe/Helsinki" android:format12Hour="HH:mm" android:format24Hour="HH:mm" />
+    </LinearLayout>
+    <TextView android:layout_width="1dp" android:layout_height="58dp" android:background="#DDE5DE" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_marginStart="5dp" android:orientation="vertical" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="14dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/clock_city_third" style="@style/WidgetCity" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:text="@string/widget_region_western" android:textColor="#596BA0" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:ellipsize="end" />
+            <TextClock android:id="@+id/date_eastern" style="@style/WidgetDate" android:layout_width="28dp" android:layout_height="match_parent"
+                android:gravity="end|center_vertical" android:timeZone="America/Los_Angeles" android:format12Hour="MM/dd" android:format24Hour="MM/dd" />
+        </LinearLayout>
+        <TextClock android:id="@+id/clock_eastern" style="@style/WidgetClock" android:layout_width="match_parent" android:layout_height="44dp"
+            android:gravity="center" android:timeZone="America/Los_Angeles" android:format12Hour="HH:mm" android:format24Hour="HH:mm" />
+    </LinearLayout>
+</LinearLayout>

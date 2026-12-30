@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_compact_name">三地时钟 · 三行概览</string>
+    <string name="widget_vertical_name">三地时钟 · 纵向</string>
+    <string name="widget_dark_name">三地时钟 · 深色</string>
+    <string name="widget_strip_name">三地时钟 · 紧凑横条</string>
+    <string name="widget_compact_description">4×2 三行实时时钟，左侧地点，右侧时间、日期、UTC 偏移及夏令时信息。</string>
+    <string name="widget_vertical_description">纵向大数字三地时钟，显示秒数和各地日期。</string>
+    <string name="widget_dark_description">深青色大数字时钟，第一座城市为主，另两地显示时间与日期。</string>
+    <string name="widget_strip_description">4×1 紧凑横条，保留横排款的加粗大数字，显示所选三地的时间和日期。</string>
+    <string name="widget_city_china">中国 · 北京</string>
+    <string name="widget_city_finland">芬兰 · 赫尔辛基</string>
+    <string name="widget_city_eastern">美西 · 洛杉矶</string>
+    <string name="widget_region_china">中国</string>
+    <string name="widget_region_finland">芬兰</string>
+    <string name="widget_region_western">美西</string>
+    <string name="widget_live_heading">三地此刻</string>
+</resources>
